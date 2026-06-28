@@ -110,7 +110,7 @@ Pixel Heroes Xのオリジナルキャラは16体。
 
 次回のファンアートコンペは、今回名前が決定する『ギャンブラー』と『ヴァンパイア』で開催予定です。
 
-[Pixel Heroes DAO Discord](https://discord.gg/pixelheroes)
+[Pixel Heroes DAO Discord](https://discord.com/invite/psZpxxybcY)
 
 あわせて読みたい 
 

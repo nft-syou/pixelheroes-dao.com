@@ -92,7 +92,7 @@ KEIさんがPHXの絵師であることがこのVCで初めて明かされまし
 
 『BattleHeroes』のプロジェクトはPixel Heroes DAO内の【ゲーム｜games】チャンネル内にて進行中です。
 
-[Pixel Heroes DAOに参加する！ \-Discord-](https://discord.gg/pixelheroes)
+[Pixel Heroes DAOに参加する！ \-Discord-](https://discord.com/invite/psZpxxybcY)
 
 ### 『GAMEプロジェクト』メンバー紹介
 

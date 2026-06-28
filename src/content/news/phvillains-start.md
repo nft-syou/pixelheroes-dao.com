@@ -90,4 +90,4 @@ syou
 
 ＼Pixel Heroes DAOに参加する／
 
-[Join Discord](https://discord.gg/pixelheroes)
+[Join Discord](https://discord.com/invite/psZpxxybcY)

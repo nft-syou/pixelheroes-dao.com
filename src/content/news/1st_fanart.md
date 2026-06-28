@@ -139,7 +139,7 @@ DAO参加者は誰でも参加出来る形で開催され、16体あるオリジ
   
 Pixel Heroes DAO『コンペ作品投稿』チャンネルにツイートリンクを投稿！
 
-[Pixel Heroes DAO Discord](https://discord.gg/pixelheroes)
+[Pixel Heroes DAO Discord](https://discord.com/invite/psZpxxybcY)
 
 ![](/wp-content/uploads/2022/08/syou-150x150.png)Syou
 
@@ -182,7 +182,7 @@ GiveawayにPixelheroesのアカウントのFollow も付け加えていただけ
 ありません。  
 参加賞などの特典の権利はファンアートの作成者のみとさせていただきます。
 
-[Pixel Heroes DAO Discord](https://discord.gg/pixelheroes)
+[Pixel Heroes DAO Discord](https://discord.com/invite/psZpxxybcY)
 
 ## 最後に｜Pixel Heroes Xファンアートコンペ
 

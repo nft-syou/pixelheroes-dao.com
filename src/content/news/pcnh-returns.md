@@ -94,4 +94,4 @@ draft: false
 
 ＼Discord／
 
-[Pixel Heroes DAO](https://discord.gg/pixelheroes)
+[Pixel Heroes DAO](https://discord.com/invite/psZpxxybcY)
