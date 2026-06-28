@@ -108,19 +108,67 @@ function deLazyload(mainEl) {
 
 /**
  * Strip known chrome elements from mainEl (in-place).
- * DO NOT remove .p-postList / .p-postListWrap (those are page content).
- * KEEP .page-links pagination nav.
+ *
+ * KEEP:
+ *   - .post_content              (the actual page/article body)
+ *   - .p-postList / .p-postListWrap when they are page content (e.g. /home/)
+ *   - .c-pagination (a.post-page-numbers) — the multi-part page-to-page nav.
+ *     (SWELL renders multi-page-post pagination as .c-pagination here, NOT
+ *      .page-links; .page-links never appears in these archives.)
+ *
+ * REMOVE (true chrome — was leaking author/tag/category/share/related/comment links):
+ *   - .p-toc            table of contents
+ *   - .p-articleMetas   post-meta breadcrumb (category list with broken nested
+ *                       /category/x/y/ URLs the flat site doesn't build, post times).
+ *                       Categories still show on part-1 via [slug].astro.
+ *   - .c-shareBtns      SWELL share buttons (the real class; .c-postShare is unused)
+ *   - .p-articleFoot    bottom meta block (also contains .p-articleMetas + tag list)
+ *   - .l-articleBottom / #after_article : prev/next OTHER posts (.p-pnLinks),
+ *                       author box (/author/), related posts (.p-relatedPosts)
+ *   - #comments / .c-comments : comment section + form
+ *   - any leftover post-meta / author / tag blocks
+ *   - <script> / <noscript> : jQuery, clipboard, GTM, Twitter embeds, and the
+ *                       data:gif lazyload fallbacks inside <noscript>
  */
 function stripChrome(mainEl) {
+  // 1. Remove known chrome containers by their real class/id.
   const REMOVE_SELECTORS = [
-    ".p-toc",          // Table of contents
-    ".c-postShare",    // Share buttons
-    "#comments",       // Comment form
-    ".c-comments",     // Comment section
+    ".p-toc", // Table of contents
+    ".p-articleMetas", // Category breadcrumb (broken nested cat URLs) + post times
+    ".c-shareBtns", // Share buttons (real SWELL class)
+    ".c-postShare", // Share buttons (legacy class name; kept for safety)
+    ".p-articleFoot", // Bottom meta: dup categories + tag list (/tag/ links)
+    ".l-articleBottom", // prev/next other posts + author box + related posts
+    "#after_article", // same block, by id
+    "#comments", // Comment section
+    ".c-comments", // Comment section (alt class)
   ];
   for (const sel of REMOVE_SELECTORS) {
     for (const el of mainEl.querySelectorAll(sel)) {
       el.remove();
+    }
+  }
+
+  // 2. Remove post-meta / author / tag blocks (belt-and-suspenders).
+  //    These cover SWELL author/tag archive links to /author/... and /tag/...
+  //    that are not migrated. (Generic utility classes in this list are no-ops
+  //    on these archives but harmless.)
+  mainEl
+    .querySelectorAll(
+      ".c-postMeta, .p-postMeta, .c-postTags, .p-tags, .c-tagList, .c-author, .p-author, .c-postAuthor, .p-postAuthor, .p-authorBox, [class*='postAuthor'], [class*='postTags']"
+    )
+    .forEach((n) => n.remove());
+
+  // 3. Remove scripts and noscript (jQuery, clipboard, GTM, embeds, data:gif).
+  mainEl.querySelectorAll("script, noscript").forEach((n) => n.remove());
+
+  // 4. Insurance: unwrap any remaining author/tag archive anchors (keep text).
+  //    Runs before origin-stripping, so match both absolute and root-relative.
+  const AUTHOR_TAG_RE = /^(https:\/\/www\.pixelheroes-dao\.com)?\/(author|tag)\//;
+  for (const a of mainEl.querySelectorAll("a")) {
+    const href = a.getAttribute("href") || "";
+    if (AUTHOR_TAG_RE.test(href)) {
+      a.replaceWith(a.text);
     }
   }
 }
