@@ -10,8 +10,9 @@ interface Props {
   description?: string;
   canonical?: string;
   ogImage?: string;
+  mainClass?: string;
 }
-const { title, description, canonical, ogImage } = Astro.props;
+const { title, description, canonical, ogImage, mainClass = "l-mainContent" } = Astro.props;
 ---
 <!doctype html>
 <html lang="ja">
@@ -23,7 +24,7 @@ const { title, description, canonical, ogImage } = Astro.props;
   </head>
   <body>
     <SiteHeader />
-    <main>
+    <main id="main_content" class={mainClass}>
       <slot />
     </main>
     <SiteFooter />

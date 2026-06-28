@@ -1,0 +1,83 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const raw = `
+				<div class="l-mainContent__inner" data-clarity-region="article">
+					<h1 class="c-pageTitle" data-style="b_bottom"><span class="c-pageTitle__inner">PHリンクのまとめ</span></h1>								<div class="post_content">
+
+<figure class="wp-block-image size-full u-mb-ctrl u-mb-0"><img decoding="async" width="128" height="128" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="/wp-content/uploads/2022/06/discord_icon_130958.png" alt="" class="wp-image-1105 lazyload" data-aspectratio="128/128"><noscript><img decoding="async" width="128" height="128" src="/wp-content/uploads/2022/06/discord_icon_130958.png" alt="" class="wp-image-1105"></noscript></figure>
+
+
+
+<p class="has-text-align-center wp-block-paragraph">[Discord]<br><a href="https://discord.gg/XHZtEMgWgV">https://discord.gg/XHZtEMgWgV</a></p>
+
+
+
+<figure class="wp-block-image size-full is-resized u-mb-ctrl u-mb-0"><img decoding="async" width="512" height="512" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="/wp-content/uploads/2022/03/naritai.png" alt="" class="wp-image-264 lazyload" style="width:128px;height:128px" data-srcset="/wp-content/uploads/2022/03/naritai.png 512w, /wp-content/uploads/2022/03/naritai-300x300.png 300w, /wp-content/uploads/2022/03/naritai-150x150.png 150w" sizes="(max-width: 512px) 100vw, 512px" ><noscript><img decoding="async" width="512" height="512" src="/wp-content/uploads/2022/03/naritai.png" alt="" class="wp-image-264" style="width:128px;height:128px" srcset="/wp-content/uploads/2022/03/naritai.png 512w, /wp-content/uploads/2022/03/naritai-300x300.png 300w, /wp-content/uploads/2022/03/naritai-150x150.png 150w" sizes="(max-width: 512px) 100vw, 512px" ></noscript></figure>
+
+
+
+<p class="has-text-align-center wp-block-paragraph">[Pixel Heroes OpenSea]<br><a href="https://opensea.io/collection/pixel-heroes-nft">https://opensea.io/collection/pixel-heroes-nft</a></p>
+
+
+
+<figure class="wp-block-image size-full is-resized u-mb-ctrl u-mb-0"><img decoding="async" width="512" height="512" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="/wp-content/uploads/2022/04/unnamed-1.png" alt="" class="wp-image-460 lazyload" style="width:128px;height:128px" data-srcset="/wp-content/uploads/2022/04/unnamed-1.png 512w, /wp-content/uploads/2022/04/unnamed-1-300x300.png 300w, /wp-content/uploads/2022/04/unnamed-1-150x150.png 150w" sizes="(max-width: 512px) 100vw, 512px" ><noscript><img decoding="async" width="512" height="512" src="/wp-content/uploads/2022/04/unnamed-1.png" alt="" class="wp-image-460" style="width:128px;height:128px" srcset="/wp-content/uploads/2022/04/unnamed-1.png 512w, /wp-content/uploads/2022/04/unnamed-1-300x300.png 300w, /wp-content/uploads/2022/04/unnamed-1-150x150.png 150w" sizes="(max-width: 512px) 100vw, 512px" ></noscript></figure>
+
+
+
+<p class="has-text-align-center wp-block-paragraph">[Pixel Heroes X OpenSea]<br><a href="https://opensea.io/collection/pixel-heroes-x">https://opensea.io/collection/pixel-heroes-x</a></p>
+
+
+
+<figure class="wp-block-image size-full is-resized u-mb-ctrl u-mb-0"><img decoding="async" width="980" height="980" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="/wp-content/uploads/2022/06/IMG_9603.png" alt="" class="wp-image-1101 lazyload" style="width:128px;height:128px" data-srcset="/wp-content/uploads/2022/06/IMG_9603.png 980w, /wp-content/uploads/2022/06/IMG_9603-300x300.png 300w, /wp-content/uploads/2022/06/IMG_9603-150x150.png 150w, /wp-content/uploads/2022/06/IMG_9603-768x768.png 768w" sizes="(max-width: 980px) 100vw, 980px" ><noscript><img decoding="async" width="980" height="980" src="/wp-content/uploads/2022/06/IMG_9603.png" alt="" class="wp-image-1101" style="width:128px;height:128px" srcset="/wp-content/uploads/2022/06/IMG_9603.png 980w, /wp-content/uploads/2022/06/IMG_9603-300x300.png 300w, /wp-content/uploads/2022/06/IMG_9603-150x150.png 150w, /wp-content/uploads/2022/06/IMG_9603-768x768.png 768w" sizes="(max-width: 980px) 100vw, 980px" ></noscript></figure>
+
+
+
+<p class="has-text-align-center wp-block-paragraph">[Pixel Crypto Ninja Heroes]<br><a href="https://opensea.io/collection/pixel-crypto-ninja-heroes">https://opensea.io/collection/pixel-crypto-ninja-heroes</a></p>
+
+
+
+<figure class="wp-block-image size-full is-resized u-mb-ctrl u-mb-0"><img decoding="async" width="400" height="400" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="/wp-content/uploads/2022/06/Twitter-social-icons-circle-blue.png" alt="" class="wp-image-1102 lazyload" style="width:130px;height:130px" data-srcset="/wp-content/uploads/2022/06/Twitter-social-icons-circle-blue.png 400w, /wp-content/uploads/2022/06/Twitter-social-icons-circle-blue-300x300.png 300w, /wp-content/uploads/2022/06/Twitter-social-icons-circle-blue-150x150.png 150w" sizes="(max-width: 400px) 100vw, 400px" ><noscript><img decoding="async" width="400" height="400" src="/wp-content/uploads/2022/06/Twitter-social-icons-circle-blue.png" alt="" class="wp-image-1102" style="width:130px;height:130px" srcset="/wp-content/uploads/2022/06/Twitter-social-icons-circle-blue.png 400w, /wp-content/uploads/2022/06/Twitter-social-icons-circle-blue-300x300.png 300w, /wp-content/uploads/2022/06/Twitter-social-icons-circle-blue-150x150.png 150w" sizes="(max-width: 400px) 100vw, 400px" ></noscript></figure>
+
+
+
+<p class="has-text-align-center wp-block-paragraph">[Twitter]<br><a href="https://twitter.com/pixelheroes_nft">https://twitter.com/pixelheroes_nft</a></p>
+
+
+
+<p class="has-text-align-center wp-block-paragraph">[GAME]<br><a href="https://game.pixelheroes-dao.com" target="_blank" rel="noreferrer noopener">https://game.pixelheroes-dao.com</a></p>
+
+
+
+<figure class="wp-block-image size-large is-resized"><img decoding="async" width="1024" height="527" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="/wp-content/uploads/2022/07/gameLogo-1-1024x527.png" alt="" class="wp-image-1279 lazyload" style="width:256px;height:132px" data-srcset="/wp-content/uploads/2022/07/gameLogo-1-1024x527.png 1024w, /wp-content/uploads/2022/07/gameLogo-1-300x154.png 300w, /wp-content/uploads/2022/07/gameLogo-1-768x395.png 768w, /wp-content/uploads/2022/07/gameLogo-1.png 1475w" sizes="(max-width: 1024px) 100vw, 1024px" ><noscript><img decoding="async" width="1024" height="527" src="/wp-content/uploads/2022/07/gameLogo-1-1024x527.png" alt="" class="wp-image-1279" style="width:256px;height:132px" srcset="/wp-content/uploads/2022/07/gameLogo-1-1024x527.png 1024w, /wp-content/uploads/2022/07/gameLogo-1-300x154.png 300w, /wp-content/uploads/2022/07/gameLogo-1-768x395.png 768w, /wp-content/uploads/2022/07/gameLogo-1.png 1475w" sizes="(max-width: 1024px) 100vw, 1024px" ></noscript></figure>
+
+
+
+<p class="has-text-align-left wp-block-paragraph">[Website]<br><a href="/" class="broken_link">/</a></p>
+
+
+
+<p class="wp-block-paragraph">[Limited heroes OpenSea]<br><a href="https://opensea.io/collection/limited-heroes">https://opensea.io/collection/limited-heroes</a></p>
+
+
+
+<p class="wp-block-paragraph">[Pixel Heroes Reality]<br><a href="https://ranknft.io/collection/pixel-heroes-nft" class="broken_link">https://ranknft.io/collection/pixel-heroes-nft</a></p>
+
+
+
+<p class="wp-block-paragraph">[Pixel Heroes X Reality]<br><a href="https://ranknft.io/collection/pixel-heroes-x" class="broken_link">https://ranknft.io/collection/pixel-heroes-x</a></p>
+
+
+
+<div class="wp-block-group"><div class="wp-block-group__inner-container"></div></div>
+				</div>
+							</div>`;
+---
+<BaseLayout
+  title="PHリンクのまとめ | Pixel Heroes DAO"
+  description="[Discord]https://discord.gg/XHZtEMgWgV [Pixel Heroes OpenSea]https://opensea.io/collection/pixel-heroes-nft [Pixel Heroe"
+  canonical="https://www.pixelheroes-dao.com/ph-link/"
+  ogImage="https://www.pixelheroes-dao.com/wp-content/uploads/2022/02/OGP2.png"
+  mainClass="l-mainContent l-article"
+>
+  <div set:html={raw} />
+</BaseLayout>

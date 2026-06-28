@@ -1,0 +1,121 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const raw = `
+				<div class="l-mainContent__inner" data-clarity-region="article">
+					<h1 class="c-pageTitle" data-style="b_bottom"><span class="c-pageTitle__inner">SITEMAP</span></h1>								<div class="post_content">
+
+<ul id="sitemap_list" class="sitemap_disp_level_0">
+<li class="home-item"><a href="/" title="Pixel Heroes DAO">Pixel Heroes DAO</a></li>
+<li class="cat-item cat-item-9"><a href="/category/dao/" title="DAO">DAO</a>
+<ul>
+	<li class="post-item post-item-1736"><a href="/phxname02/" title="『PHX』ネーミングプロジェクト第二弾">『PHX』ネーミングプロジェクト第二弾</a></li>
+	<li class="post-item post-item-1706"><a href="/fin2ndgame/" title="【終了】第2回Pixel Heroes GAME大会">【終了】第2回Pixel Heroes GAME大会</a></li>
+	<li class="post-item post-item-1632"><a href="/2ndcoremember/" title="第二期コアメンバー活動開始しました。">第二期コアメンバー活動開始しました。</a></li>
+	<li class="post-item post-item-1543"><a href="/game-tournament2nd/" title="第２回Pixel Heroesゲーム大会の開催が決定！">第２回Pixel Heroesゲーム大会の開催が決定！</a></li>
+	<li class="post-item post-item-1396"><a href="/battleheroes/" title="【3分でわかる】Pixel Heroes Game『Battle Heroes』">【3分でわかる】Pixel Heroes Game『Battle Heroes』</a></li>
+	<li class="post-item post-item-1363"><a href="/1st_fanart/" title="第１回Pixel Heroes DAOファンアートコンペ開催！">第１回Pixel Heroes DAOファンアートコンペ開催！</a></li>
+	<li class="post-item post-item-1344"><a href="/dao-vote/" title="重要事項決定時に行われるガバナンス投票とは？">重要事項決定時に行われるガバナンス投票とは？</a></li>
+	<li class="post-item post-item-1294"><a href="/phx-name/" title="PHXオリジナル個体ネーミングプロジェクト始動！">PHXオリジナル個体ネーミングプロジェクト始動！</a></li>
+	<li class="post-item post-item-1207"><a href="/nft-color7-9-10/" title="7/9-10 NFT COLORフィジカルイベントin大阪">7/9-10 NFT COLORフィジカルイベントin大阪</a></li>
+	<li class="post-item post-item-1006"><a href="/ph-dao-sticker/" title="PH-DAOで使える!?特殊スタンプの紹介">PH-DAOで使える!?特殊スタンプの紹介</a></li>
+	<li class="post-item post-item-966"><a href="/roles/" title="Pixel Heroes DAOで獲得可能なロールの一覧">Pixel Heroes DAOで獲得可能なロールの一覧</a></li>
+	<li class="post-item post-item-471"><a href="/2022-1st-dao-mvp/" title="2022年1〜3月DAO-MVPが決定しました">2022年1〜3月DAO-MVPが決定しました</a></li>
+	<li class="post-item post-item-227"><a href="/kitasin-ehon/" title="『勇者ふじさんと伝説の宝物』きたしん画伯の絵本動画！">『勇者ふじさんと伝説の宝物』きたしん画伯の絵本動画！</a></li>
+<li class="cat-item cat-item-14"><a href="/category/dao/event/" title="EVENT">EVENT</a>
+<ul>
+	<li class="post-item post-item-2007"><a href="/pcnh-returns/" title="2023年4月開催決定！ピクチェンリターンズ">2023年4月開催決定！ピクチェンリターンズ</a></li>
+	<li class="post-item post-item-1961"><a href="/pixel-heroes-game3/" title="【第3回】最強ヒーロー決定戦｜Pixel Heroesゲーム大会">【第3回】最強ヒーロー決定戦｜Pixel Heroesゲーム大会</a></li>
+	<li class="post-item post-item-1736"><a href="/phxname02/" title="『PHX』ネーミングプロジェクト第二弾">『PHX』ネーミングプロジェクト第二弾</a></li>
+	<li class="post-item post-item-1706"><a href="/fin2ndgame/" title="【終了】第2回Pixel Heroes GAME大会">【終了】第2回Pixel Heroes GAME大会</a></li>
+	<li class="post-item post-item-1543"><a href="/game-tournament2nd/" title="第２回Pixel Heroesゲーム大会の開催が決定！">第２回Pixel Heroesゲーム大会の開催が決定！</a></li>
+	<li class="post-item post-item-1363"><a href="/1st_fanart/" title="第１回Pixel Heroes DAOファンアートコンペ開催！">第１回Pixel Heroes DAOファンアートコンペ開催！</a></li>
+	<li class="post-item post-item-1294"><a href="/phx-name/" title="PHXオリジナル個体ネーミングプロジェクト始動！">PHXオリジナル個体ネーミングプロジェクト始動！</a></li>
+	<li class="post-item post-item-1207"><a href="/nft-color7-9-10/" title="7/9-10 NFT COLORフィジカルイベントin大阪">7/9-10 NFT COLORフィジカルイベントin大阪</a></li>
+	<li class="post-item post-item-471"><a href="/2022-1st-dao-mvp/" title="2022年1〜3月DAO-MVPが決定しました">2022年1〜3月DAO-MVPが決定しました</a></li>
+	<li class="post-item post-item-247"><a href="/hero-general-election/" title="【Pixel Heroes杯】第１回ヒーロー総選挙が行われました">【Pixel Heroes杯】第１回ヒーロー総選挙が行われました</a></li>
+	<li class="post-item post-item-259"><a href="/general-election1/" title="第１回【Pixel Heroes 総選挙】開催決定！">第１回【Pixel Heroes 総選挙】開催決定！</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="cat-item cat-item-7"><a href="/category/info/" title="info.">info.</a>
+<ul>
+	<li class="post-item post-item-2007"><a href="/pcnh-returns/" title="2023年4月開催決定！ピクチェンリターンズ">2023年4月開催決定！ピクチェンリターンズ</a></li>
+	<li class="post-item post-item-1706"><a href="/fin2ndgame/" title="【終了】第2回Pixel Heroes GAME大会">【終了】第2回Pixel Heroes GAME大会</a></li>
+	<li class="post-item post-item-1632"><a href="/2ndcoremember/" title="第二期コアメンバー活動開始しました。">第二期コアメンバー活動開始しました。</a></li>
+	<li class="post-item post-item-1543"><a href="/game-tournament2nd/" title="第２回Pixel Heroesゲーム大会の開催が決定！">第２回Pixel Heroesゲーム大会の開催が決定！</a></li>
+	<li class="post-item post-item-1396"><a href="/battleheroes/" title="【3分でわかる】Pixel Heroes Game『Battle Heroes』">【3分でわかる】Pixel Heroes Game『Battle Heroes』</a></li>
+	<li class="post-item post-item-1363"><a href="/1st_fanart/" title="第１回Pixel Heroes DAOファンアートコンペ開催！">第１回Pixel Heroes DAOファンアートコンペ開催！</a></li>
+	<li class="post-item post-item-1344"><a href="/dao-vote/" title="重要事項決定時に行われるガバナンス投票とは？">重要事項決定時に行われるガバナンス投票とは？</a></li>
+	<li class="post-item post-item-1207"><a href="/nft-color7-9-10/" title="7/9-10 NFT COLORフィジカルイベントin大阪">7/9-10 NFT COLORフィジカルイベントin大阪</a></li>
+	<li class="post-item post-item-835"><a href="/pcnh-sale-info/" title="【完売】Pixel Crypto Ninja Heroes発売情報">【完売】Pixel Crypto Ninja Heroes発売情報</a></li>
+	<li class="post-item post-item-471"><a href="/2022-1st-dao-mvp/" title="2022年1〜3月DAO-MVPが決定しました">2022年1〜3月DAO-MVPが決定しました</a></li>
+	<li class="post-item post-item-376"><a href="/phninja/" title="What kind of collection is［Pixel Crypto Ninja Heroes］">What kind of collection is［Pixel Crypto Ninja Heroes］</a></li>
+	<li class="post-item post-item-247"><a href="/hero-general-election/" title="【Pixel Heroes杯】第１回ヒーロー総選挙が行われました">【Pixel Heroes杯】第１回ヒーロー総選挙が行われました</a></li>
+	<li class="post-item post-item-259"><a href="/general-election1/" title="第１回【Pixel Heroes 総選挙】開催決定！">第１回【Pixel Heroes 総選挙】開催決定！</a></li>
+</ul>
+</li>
+<li class="cat-item cat-item-8"><a href="/category/project/" title="PROJECT">PROJECT</a>
+<ul>
+	<li class="post-item post-item-1294"><a href="/phx-name/" title="PHXオリジナル個体ネーミングプロジェクト始動！">PHXオリジナル個体ネーミングプロジェクト始動！</a></li>
+	<li class="post-item post-item-1192"><a href="/phvillains-start/" title="Pixel Heroes Villains始動！">Pixel Heroes Villains始動！</a></li>
+	<li class="post-item post-item-1141"><a href="/pcnh-picturebook/" title="Pixel Crypto Ninja Heros 図鑑 -Picture Book- 5,555体一覧">Pixel Crypto Ninja Heros 図鑑 -Picture Book- 5,555体一覧</a></li>
+	<li class="post-item post-item-1120"><a href="/phx-picturebook/" title="Pixel Heroes X 図鑑 -Picture Book- 5,555体一覧">Pixel Heroes X 図鑑 -Picture Book- 5,555体一覧</a></li>
+	<li class="post-item post-item-1019"><a href="/pixel-heroes-picturebook/" title="Pixel Heroes 図鑑 -Picture Book- 1,000体一覧">Pixel Heroes 図鑑 -Picture Book- 1,000体一覧</a></li>
+	<li class="post-item post-item-835"><a href="/pcnh-sale-info/" title="【完売】Pixel Crypto Ninja Heroes発売情報">【完売】Pixel Crypto Ninja Heroes発売情報</a></li>
+	<li class="post-item post-item-376"><a href="/phninja/" title="What kind of collection is［Pixel Crypto Ninja Heroes］">What kind of collection is［Pixel Crypto Ninja Heroes］</a></li>
+<li class="cat-item cat-item-22"><a href="/category/project/phx/" title="PixeHeroes X">PixeHeroes X</a>
+<ul>
+	<li class="post-item post-item-1736"><a href="/phxname02/" title="『PHX』ネーミングプロジェクト第二弾">『PHX』ネーミングプロジェクト第二弾</a></li>
+	<li class="post-item post-item-1396"><a href="/battleheroes/" title="【3分でわかる】Pixel Heroes Game『Battle Heroes』">【3分でわかる】Pixel Heroes Game『Battle Heroes』</a></li>
+	<li class="post-item post-item-1363"><a href="/1st_fanart/" title="第１回Pixel Heroes DAOファンアートコンペ開催！">第１回Pixel Heroes DAOファンアートコンペ開催！</a></li>
+	<li class="post-item post-item-1294"><a href="/phx-name/" title="PHXオリジナル個体ネーミングプロジェクト始動！">PHXオリジナル個体ネーミングプロジェクト始動！</a></li>
+	<li class="post-item post-item-1120"><a href="/phx-picturebook/" title="Pixel Heroes X 図鑑 -Picture Book- 5,555体一覧">Pixel Heroes X 図鑑 -Picture Book- 5,555体一覧</a></li>
+</ul>
+</li>
+<li class="cat-item cat-item-23"><a href="/category/project/phs/" title="Pixel Heroes">Pixel Heroes</a>
+<ul>
+	<li class="post-item post-item-1396"><a href="/battleheroes/" title="【3分でわかる】Pixel Heroes Game『Battle Heroes』">【3分でわかる】Pixel Heroes Game『Battle Heroes』</a></li>
+	<li class="post-item post-item-1019"><a href="/pixel-heroes-picturebook/" title="Pixel Heroes 図鑑 -Picture Book- 1,000体一覧">Pixel Heroes 図鑑 -Picture Book- 1,000体一覧</a></li>
+</ul>
+</li>
+<li class="cat-item cat-item-15"><a href="/category/project/villans/" title="Villains">Villains</a>
+<ul>
+	<li class="post-item post-item-1192"><a href="/phvillains-start/" title="Pixel Heroes Villains始動！">Pixel Heroes Villains始動！</a></li>
+</ul>
+</li>
+<li class="cat-item cat-item-18"><a href="/category/project/pcnh/" title="ピク忍">ピク忍</a>
+<ul>
+	<li class="post-item post-item-2007"><a href="/pcnh-returns/" title="2023年4月開催決定！ピクチェンリターンズ">2023年4月開催決定！ピクチェンリターンズ</a></li>
+	<li class="post-item post-item-1396"><a href="/battleheroes/" title="【3分でわかる】Pixel Heroes Game『Battle Heroes』">【3分でわかる】Pixel Heroes Game『Battle Heroes』</a></li>
+	<li class="post-item post-item-1141"><a href="/pcnh-picturebook/" title="Pixel Crypto Ninja Heros 図鑑 -Picture Book- 5,555体一覧">Pixel Crypto Ninja Heros 図鑑 -Picture Book- 5,555体一覧</a></li>
+	<li class="post-item post-item-835"><a href="/pcnh-sale-info/" title="【完売】Pixel Crypto Ninja Heroes発売情報">【完売】Pixel Crypto Ninja Heroes発売情報</a></li>
+	<li class="post-item post-item-376"><a href="/phninja/" title="What kind of collection is［Pixel Crypto Ninja Heroes］">What kind of collection is［Pixel Crypto Ninja Heroes］</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="page_item page-item-108"><a href="/contact/">contact</a></li>
+<li class="page_item page-item-951"><a href="/dao-work/">DAO WORK</a></li>
+<li class="page_item page-item-79"><a href="/derived-work/">Derived work-二次創作-</a></li>
+<li class="page_item page-item-91"><a href="/external-lins/">External lins</a></li>
+<li class="page_item page-item-76"><a href="/faq/">FAQ</a></li>
+<li class="page_item page-item-926"><a href="/home/">HOME</a></li>
+<li class="page_item page-item-1097"><a href="/ph-link/">PHリンクのまとめ</a></li>
+<li class="page_item page-item-69"><a href="/road-map/">ROAD MAP</a></li>
+<li class="page_item page-item-2"><a href="/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-11 current_page_item"><a href="/sitemap/" aria-current="page">SITEMAP</a></li>
+<li class="page_item page-item-56"><a href="/kijiitiran/">投稿ページ</a></li>
+</ul>
+
+				</div>
+							</div>`;
+---
+<BaseLayout
+  title="SITEMAP | Pixel Heroes DAO"
+  canonical="https://www.pixelheroes-dao.com/sitemap/"
+  ogImage="https://www.pixelheroes-dao.com/wp-content/uploads/2022/02/OGP2.png"
+  mainClass="l-mainContent l-article"
+>
+  <div set:html={raw} />
+</BaseLayout>

@@ -1,0 +1,54 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const raw = `<div class="l-mainContent__inner" data-clarity-region="article">
+				<h1 class="c-pageTitle" data-style="b_bottom"><span class="c-pageTitle__inner">DAO WORK</span></h1>								<div class="post_content">
+
+<h2 class="wp-block-heading" id="pj">進行中のプロジェクト</h2>
+
+
+
+<h3 class="wp-block-heading">Pixel Heroes Villans</h3>
+
+
+
+<h3 class="wp-block-heading">GAME化プロジェクト</h3>
+
+
+
+<p class="wp-block-paragraph">『Pixel Heroes』『Pixel Heroes X』『Pixel Crypto Ninja Heros』のNFTを所持している方は自分のヒーローを使って遊ぶことができます。</p>
+
+
+
+<div class="swell-block-button is-style-btn_normal"><a href="https://game.pixelheroes-dao.com/" class="swell-block-button__link"><span>Pixel Heroes Game</span></a></div>
+
+
+
+<h3 class="wp-block-heading">Hero IP化プロジェクト</h3>
+
+
+
+<h2 class="wp-block-heading" id="event">イベント</h2>
+
+
+
+<div class="swell-block-button is-style-btn_line"><a href="/category/dao/event/" class="swell-block-button__link broken_link"><span>もっと見る</span></a></div>
+
+
+
+<h2 class="wp-block-heading" id="dao">DAO関連</h2>
+
+
+
+<div class="swell-block-button is-style-btn_line"><a href="/category/dao/" class="swell-block-button__link broken_link"><span>もっと見る</span></a></div>
+				</div>
+							</div>`;
+---
+<BaseLayout
+  title="DAO WORK | Pixel Heroes DAO"
+  description="進行中のプロジェクト Pixel Heroes Villans GAME化プロジェクト 『Pixel Heroes』『Pixel Heroes X』『Pixel Crypto Ninja Heros』のNFTを所持している方は自分のヒーロー"
+  canonical="https://www.pixelheroes-dao.com/dao-work/"
+  ogImage="https://www.pixelheroes-dao.com/wp-content/uploads/2022/02/OGP2.png"
+  mainClass="l-mainContent l-article"
+>
+  <div set:html={raw} />
+</BaseLayout>
