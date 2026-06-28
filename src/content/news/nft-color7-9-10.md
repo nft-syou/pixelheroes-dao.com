@@ -37,8 +37,6 @@ Pixel Heroesシリーズのホルダーさんは、会場でPixel Heroes GAMEを
 
 Pixel Heroes GAME
 
-目次
-
 ## 開催場所
 
 大阪の心斎橋駅から徒歩4分『オーガニック南船場ビル 201』での開催となります。

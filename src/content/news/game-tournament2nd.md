@@ -11,8 +11,6 @@ Pixel Heroes Game『Battle Heroes』の第2回大会の開催が決定しまし�
 <https://game.pixelheroes-dao.com/>  
 【GAME URL】
 
-目次
-
 ## BattleHeroes 『ゲーム大会情報』
 
 16名によるトーナメント方式での開催が決定！

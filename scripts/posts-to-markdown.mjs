@@ -46,6 +46,10 @@ for (const [slug, meta] of Object.entries(META)) {
   const thumb = stripOrigin(attr(html, /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']*)/i));
   const el = root.querySelector(".post_content");
   if (!el) { console.error("NO .post_content:", slug); continue; }
+  // SWELL のテンプレート由来チャンク(目次/関連記事リスト)を本文DOMから除去。
+  // - 目次: アーカイブで内部リンクが剥がれ見出し「目次」だけ残るため .p-toc を丸ごと削除。
+  // - 関連記事: 本文埋め込みの投稿リスト(.p-postListWrap/.p-postList)と関連記事(.p-relatedPosts)を削除。
+  el.querySelectorAll(".p-toc, .p-postListWrap, .p-postList, .p-relatedPosts").forEach((n) => n.remove());
   const rawMd = nhm.translate(el.innerHTML).trim();
   const md = rawMd.replace(/https?:\/\/www\.pixelheroes-dao\.com/g, "");
   const fm = [

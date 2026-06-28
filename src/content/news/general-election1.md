@@ -12,8 +12,6 @@ draft: false
 
 Pixel Heroes やPixel Heroes Xをお持ちの方は誰でも参加費・事前登録なしで参加可能です。
 
-目次
-
 ## 概要｜Pixel Heroes 総選挙
 
 どこかで聞いたこと聞いたことのあるような企画。

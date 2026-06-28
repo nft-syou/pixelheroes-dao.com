@@ -6,8 +6,6 @@ categories: ["dao"]
 draft: false
 ---
 
-目次
-
 ## ホルダーロール
 
 『[#collabland-join](https://discord.gg/xzf6eZ3BDS)』のチャンネルでメタマスクのウォレットを接続することで得られるロール。

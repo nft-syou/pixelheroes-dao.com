@@ -14,8 +14,6 @@ Pixel Heroes GAME【Batte Heroes】では『[Pixel Heroes NFT](https://opensea.i
 
 [Pixel Heroes Game](https://game.pixelheroes-dao.com/)
 
-目次
-
 ## Pixel Heroes Game制作の背景/歴史
 
 2022年01月08日（土）にDiscord内のボイスチャットにてBoo Channg/Edyが中心となりPixel HeroesのNFTで遊べるGameの開発を進めていくことが決定。

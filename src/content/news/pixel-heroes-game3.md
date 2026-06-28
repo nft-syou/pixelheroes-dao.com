@@ -18,8 +18,6 @@ Pixel Heroes主催のゲーム大会の開催が決定！
 
 Pixel Heroes DAO
 
-目次
-
 ## 参加概要｜Pixel Heroesゲーム大会
 
 ### 開催日時

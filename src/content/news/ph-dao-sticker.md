@@ -14,8 +14,6 @@ PH-DAOに遊びに来た人は必見。
 
 Pixel Heroes DAO最古参のひとりでスタンプ製作者の”Mochaもか”が伝授します。
 
-目次
-
 ## PH-DAOで使えるスタンプ
 
 Pixel Heroes DAOにはスタンプがあるの？  

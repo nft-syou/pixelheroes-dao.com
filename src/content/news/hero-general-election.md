@@ -16,8 +16,6 @@ Pixel Heroes DAO内で第一回ヒーロー総選挙が開催されました。
 
 [「Pixel Heroes（ピクセルヒーローズ）」初の大型イベント「ヒーロー総選挙」に参加！企画したのはみなさん…](https://naritai-hojosen.com/phvote/4392/) 【NFT】「Pixel Heroes」初の大型ホルダーイベント「ヒーロー総選挙」がPixel Heroes DAO内で開催されました！結果をまとめただけでなく、開催の経緯やDAOの楽しみ方なども… 
 
-目次
-
 ## 開催の経緯【Pixel Heroes杯】第一回ヒーロー総選挙
 
 発案は[なりタイ](https://twitter.com/naritai%5Fhojosen)さんの2022/03/04の発言から始まりました。

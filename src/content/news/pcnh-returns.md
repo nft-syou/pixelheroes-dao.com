@@ -69,8 +69,6 @@ draft: false
 
 [操作方法を詳しく見てみる](https://www.canva.com/design/DAFU5ZJHivY/gl%5FWdzBpCQDun-rXGFV2Mg/view?utm%5Fcontent=DAFU5ZJHivY&utm%5Fcampaign=designshare&utm%5Fmedium=link&utm%5Fsource=publishsharelink)
 
-目次
-
 ## 【Pixel Crypto Ninja Heroes】  
 第2章！
 

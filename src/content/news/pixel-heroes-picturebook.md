@@ -22,8 +22,6 @@ draft: false
 
 [「Pixel Heroes NFT」 OpenSea](https://opensea.io/collection/pixel-heroes-nft)
 
-目次
-
 ## Pixel Heroes 図鑑
 
 「**伝説のHEROもいれば、遅れてやってくるHEROもいる。**」
@@ -50,7 +48,3 @@ draft: false
  一体どれがレアなの⁉ っと、**気になる方は下の記事を✅チェックです☟☟☟**
 
 https://crypto-rooms.net/pixelherose-rare/
-
-* [ 2022年9月7日 PixeHeroes X 【3分でわかる】Pixel Heroes Game『Battle Heroes』 ](/battleheroes/)
-* [ 2022年6月23日 ピク忍 Pixel Crypto Ninja Heros 図鑑 -Picture Book- 5,555体一覧 ](/pcnh-picturebook/)
-* [ 2022年6月23日 PixeHeroes X Pixel Heroes X 図鑑 -Picture Book- 5,555体一覧 ](/phx-picturebook/)

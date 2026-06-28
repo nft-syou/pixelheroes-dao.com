@@ -16,8 +16,6 @@ draft: false
 
 [結果発表](/1st%5Ffanart/3/)
 
-目次
-
 ## Pixel Heroes X『Brave』と『Ork』の名前は〇〇とXXに決定！
 
 8/12〜8/15までDAO内でPHXネーミング投票が行われました。

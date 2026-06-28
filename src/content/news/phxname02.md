@@ -14,8 +14,6 @@ Pixel Heroes DAO内の特設チャンネルにて開催中です。
 
 Pixel Heroes DAO
 
-目次
-
 ## Pixel Heroes Xオリジナル個体『ギャンブラー』『ヴァンパイア』
 
 なりタイ

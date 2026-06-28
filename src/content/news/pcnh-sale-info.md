@@ -10,8 +10,6 @@ draft: false
 
 Pixel Cryto Ninja Heroesの詳細は[コチラ](/lp/pcnh/)。
 
-目次
-
 ## Pixel Crypto Ninja Heroesの発売日は？
 
 プレセールとパブリックセールではURLが違います。  

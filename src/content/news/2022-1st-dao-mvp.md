@@ -14,8 +14,6 @@ draft: false
 2. Samurai1さん
 3. SYOUさん
 
-目次
-
 ## Pixel Heroes DAO四半期MVPレポート
 
 2022年4/12〜4/24の日程で開催されました。
