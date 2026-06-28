@@ -1,0 +1,21 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const posts = (await getCollection("news", ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<BaseLayout title="記事一覧 | Pixel Heroes DAO">
+  <h1>記事一覧</h1>
+  <ul class="news-list">
+    {posts.map((p) => (
+      <li>
+        <a href={`/${p.slug}/`}>
+          {p.data.thumbnail && <img src={p.data.thumbnail} alt="" loading="lazy" />}
+          <span>{p.data.date.toLocaleDateString("ja-JP")}</span>
+          <span>{p.data.title}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</BaseLayout>
