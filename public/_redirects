@@ -1,0 +1,7 @@
+# Cloudflare Pages redirects — 移行で削除/変更した URL の 301
+# 削除したページ（フォーム廃止・WP初期ページ）
+/contact/        /    301
+/sample-page/    /    301
+
+# 旧 WordPress サイトマップXMLへの被リンク救済（Astro は sitemap-index.xml を生成）
+/sitemap.xml     /sitemap-index.xml    301
