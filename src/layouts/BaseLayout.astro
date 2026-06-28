@@ -22,6 +22,8 @@ interface Props {
   mainClass?: string;
   /** パンくず/見出し用の短いページ名（未指定なら title から導出） */
   pageTitle?: string;
+  /** パンくずの中間アイテム（投稿はカテゴリーを渡す）。未指定なら pageTitle/title から導出 */
+  breadcrumb?: { label: string; href?: string }[];
 }
 const {
   title, description, canonical, ogImage,
@@ -47,7 +49,7 @@ const bodyClass = Astro.props.bodyClass ?? (isFront
     <div id="body_wrap" class={bodyClass}>
       <SiteSpMenu />
       <SiteHeader variant={isFront ? "front" : "article"} />
-      {!isFront && <Breadcrumb title={pageTitle ?? title} />}
+      {!isFront && <Breadcrumb title={pageTitle ?? title} items={Astro.props.breadcrumb} />}
       <div id="content" class="l-content l-container">
         <main id="main_content" class={mainClass}>
           <slot />

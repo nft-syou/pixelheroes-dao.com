@@ -2,6 +2,7 @@
 import { getCollection, getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { CATEGORY_NAMES, CATEGORY_IDS } from "../data/categories.ts";
+import { POST_MODIFIED } from "../data/post-modified.ts";
 
 // Multi-page posts: maps slug → total number of parts (including part 1)
 const NEXTPAGE_COUNTS: Record<string, number> = {
@@ -25,15 +26,29 @@ const cleanTitle = post.data.title.replace(/\s*[|｜]\s*Pixel Heroes DAO.*$/, ""
 const d = post.data.date;
 const iso = d.toISOString().slice(0, 10);
 const dateJa = d.toLocaleDateString("ja-JP", { year: "numeric", month: "numeric", day: "numeric" });
+
+// 更新日（公開日と異なる場合のみ表示）
+const modIso = POST_MODIFIED[slug];
+const modJa = modIso && modIso !== iso
+  ? new Date(modIso + "T00:00:00Z").toLocaleDateString("ja-JP", { year: "numeric", month: "numeric", day: "numeric" })
+  : null;
+// タイトル横の大きな日付は現行に合わせ「更新日（無ければ公開日）」を表示
+const headDate = new Date((modIso || iso) + "T00:00:00Z");
+
+// パンくず: ホーム > 主カテゴリー
+const primaryCat = post.data.categories?.[0];
+const breadcrumb = primaryCat
+  ? [{ label: CATEGORY_NAMES[primaryCat] ?? primaryCat, href: `/category/${primaryCat}/` }]
+  : undefined;
 ---
-<BaseLayout title={post.data.title} ogImage={post.data.thumbnail} pageTitle={cleanTitle} mainClass="l-mainContent l-article">
+<BaseLayout title={post.data.title} ogImage={post.data.thumbnail} pageTitle={cleanTitle} breadcrumb={breadcrumb} mainClass="l-mainContent l-article">
   <div class="l-mainContent__inner">
     <article>
       <div class="p-articleHead c-postTitle">
         <h1 class="c-postTitle__ttl">{cleanTitle}</h1>
-        <time class="c-postTitle__date u-thin" datetime={iso} aria-hidden="true">
-          <span class="__y">{d.getFullYear()}</span>
-          <span class="__md">{d.getMonth() + 1}/{d.getDate()}</span>
+        <time class="c-postTitle__date u-thin" datetime={(modIso || iso)} aria-hidden="true">
+          <span class="__y">{headDate.getUTCFullYear()}</span>
+          <span class="__md">{headDate.getUTCMonth() + 1}/{headDate.getUTCDate()}</span>
         </time>
       </div>
       <div class="p-articleMetas -top">
@@ -44,6 +59,7 @@ const dateJa = d.toLocaleDateString("ja-JP", { year: "numeric", month: "numeric"
         </div>
         <div class="p-articleMetas__times c-postTimes u-thin">
           <time class="c-postTimes__posted icon-posted" datetime={iso} aria-label="公開日">{dateJa}</time>
+          {modJa && <time class="c-postTimes__modified icon-modified" datetime={modIso} aria-label="更新日">{modJa}</time>}
         </div>
       </div>
       {post.data.thumbnail && (

@@ -1,12 +1,18 @@
 ---
-// パンくず（現行 #breadcrumb を移植）。ホーム > 現在ページ名。
-interface Props { title: string; }
-const { title } = Astro.props;
-const label = title.replace(/\s*[|｜]\s*Pixel Heroes DAO.*$/, "").trim() || title;
+// パンくず（現行 #breadcrumb を移植）。ホーム > 中間アイテム。
+// items 未指定なら title から現在ページ名を導出（固定ページ用）。
+interface Crumb { label: string; href?: string; }
+interface Props { title?: string; items?: Crumb[]; }
+const { title = "", items } = Astro.props;
+const derived: Crumb[] = items ?? [{ label: title.replace(/\s*[|｜]\s*Pixel Heroes DAO.*$/, "").trim() || title }];
 ---
 <div id="breadcrumb" class="p-breadcrumb -bg-on">
 	<ol class="p-breadcrumb__list l-container">
 		<li class="p-breadcrumb__item"><a href="/" class="p-breadcrumb__text"><span class="__home icon-home"> ホーム</span></a></li>
-		<li class="p-breadcrumb__item"><span class="p-breadcrumb__text">{label}</span></li>
+		{derived.map((c) => (
+			<li class="p-breadcrumb__item">
+				{c.href ? <a href={c.href} class="p-breadcrumb__text">{c.label}</a> : <span class="p-breadcrumb__text">{c.label}</span>}
+			</li>
+		))}
 	</ol>
 </div>

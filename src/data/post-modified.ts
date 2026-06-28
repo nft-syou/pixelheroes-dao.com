@@ -1,0 +1,27 @@
+// 各投稿の更新日（WP REST API /wp-json/wp/v2/posts の modified 由来）。
+// 公開日(date)と異なる場合のみ投稿ヘッダーに「更新日」を表示する。
+export const POST_MODIFIED: Record<string, string> = {
+  "pcnh-returns": "2023-04-05",
+  "pixel-heroes-game3": "2023-03-07",
+  "phxname02": "2023-03-02",
+  "fin2ndgame": "2022-09-25",
+  "2ndcoremember": "2022-09-23",
+  "game-tournament2nd": "2022-09-24",
+  "battleheroes": "2022-09-17",
+  "1st_fanart": "2022-09-26",
+  "dao-vote": "2022-08-11",
+  "phx-name": "2022-09-07",
+  "phvillains-start": "2022-08-10",
+  "nft-color7-9-10": "2022-09-07",
+  "pcnh-picturebook": "2022-06-23",
+  "phx-picturebook": "2022-06-23",
+  "pixel-heroes-picturebook": "2022-06-24",
+  "ph-dao-sticker": "2022-09-07",
+  "roles": "2022-05-31",
+  "pcnh-sale-info": "2022-05-31",
+  "2022-1st-dao-mvp": "2022-09-07",
+  "phninja": "2022-05-31",
+  "hero-general-election": "2022-05-31",
+  "general-election1": "2022-05-31",
+  "kitasin-ehon": "2022-05-02",
+};
