@@ -32,6 +32,7 @@ for (const f of htmls) {
   // root-relative href/src only (internal). strip query/hash.
   const refs = [...html.matchAll(/(?:href|src)=["'](\/[^"'>]*)["']/g)].map((m) => m[1]);
   for (const raw of refs) {
+    if (raw.startsWith("//")) continue; // protocol-relative external URL
     const ref = raw.split("#")[0].split("?")[0];
     if (!ref || ref === "/") continue;
     if (/\.(xml|txt)$/.test(ref)) continue;
