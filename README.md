@@ -15,11 +15,14 @@ WordPress（SWELL テーマ）から **[Astro](https://astro.build/) 製の静�
 
 | 項目 | 内容 |
 |---|---|
-| フレームワーク | Astro `^4.16`（静的サイト生成 / SSG） |
+| フレームワーク | Astro `^4.16`（静的サイト生成 / SSG）+ `@astrojs/cloudflare` アダプタ（`output: "hybrid"`） |
 | サイトマップ | `@astrojs/sitemap`（`sitemap-index.xml` 自動生成） |
-| ホスティング | Cloudflare Pages（無料枠・無料SSL・CDN） |
+| ホスティング | **Cloudflare（Workers + 静的アセット）**。無料枠・無料SSL・CDN。`wrangler.jsonc` で設定 |
 | Node | **v22**（`.nvmrc` で固定） |
 | デザイン | 旧 WordPress(SWELL) を忠実再現（CSS/アセットを移植） |
+
+> 全ページが静的に事前レンダリングされ（`getStaticPaths`）、`dist/` の静的アセットとして配信されます。
+> Cloudflare の自動連携によりアダプタ構成（Workers デプロイ）になっていますが、動的なサーバー処理は持ちません。
 
 ---
 
@@ -32,16 +35,16 @@ WordPress（SWELL テーマ）から **[Astro](https://astro.build/) 製の静�
 
 ```bash
 npm install        # 依存をインストール
-npm run dev        # 開発サーバー（http://localhost:4321）
+npm run dev        # 開発サーバー（http://localhost:4321、高速・ホットリロード）
 npm run build      # 本番ビルド（dist/ に出力）
-npm run preview    # ビルド結果をローカル配信して確認
+npm run preview    # build + wrangler dev（本番に近い Cloudflare ランタイムで確認）
 npm run check      # Astro の型/診断チェック
 ```
 
-スマホ実機で確認したいときは LAN 公開:
+スマホ実機で確認したいときは開発サーバーを LAN 公開:
 
 ```bash
-npm run preview -- --host    # 表示された Network URL をスマホ（同一Wi-Fi）で開く
+npm run dev -- --host    # 表示された Network URL をスマホ（同一Wi-Fi）で開く
 ```
 
 ---
@@ -70,7 +73,8 @@ npm run preview -- --host    # 表示された Network URL をスマホ（同一
 │  └ robots.txt
 ├ scripts/                  … 移行・検証用スクリプト（下記参照）
 ├ docs/superpowers/         … 設計書・実装計画・移行チェックリスト
-├ astro.config.mjs          … site / trailingSlash / sitemap 設定
+├ astro.config.mjs          … site / trailingSlash / sitemap / Cloudflare アダプタ
+├ wrangler.jsonc            … Cloudflare（Workers + 静的アセット）設定
 └ .nvmrc                    … Node バージョン(22)
 ```
 
@@ -123,18 +127,20 @@ draft: false                                             # true で非公開（�
 
 ---
 
-## デプロイ（Cloudflare Pages）
+## デプロイ（Cloudflare）
 
-`main` への push で自動デプロイされます。Cloudflare Pages のビルド設定:
+GitHub 連携により、**`main` への push で自動ビルド・デプロイ**されます。
+ブランチ/PR ごとにプレビューURLが発行され、本番は独自ドメイン `pixelheroes-dao.com`（無料SSL）に配信されます。
 
-| 設定 | 値 |
-|---|---|
-| Build command | `npm run build` |
-| Build output directory | `dist` |
-| 環境変数 | `NODE_VERSION` = `22` |
+- ビルド設定: Build command `npm run build` / 出力 `dist` / `NODE_VERSION=22`
+- ランタイム設定: `wrangler.jsonc`（`dist` を静的アセットとして配信）
+- リダイレクト: `public/_redirects`（ビルドで `dist/_redirects` に出力）
 
-- プレビュー: ブランチ/PR ごとにプレビューURLが発行されます
-- 本番: 独自ドメイン `pixelheroes-dao.com` を割当（無料SSL）
+手動デプロイ（要 Cloudflare 認証）:
+
+```bash
+npm run deploy     # npm run build && wrangler deploy
+```
 
 ---
 
