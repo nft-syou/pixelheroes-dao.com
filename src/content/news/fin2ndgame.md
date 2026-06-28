@@ -20,6 +20,8 @@ GAME URL
 
 ## 第２回最強ヒーロー決定戦の結果
 
+![](/wp-content/uploads/2022/07/gameLogo-1-1024x527.png)
+
 16名によるトーナメント方式での開催となりました。
 
 1，2回戦は１GAMEマッチ、準決勝からはYOUTUBE配信を交えての3GAMEマッチとして争われました。
@@ -32,6 +34,8 @@ GAME URL
 
 ### 大会結果
 
+![](/wp-content/uploads/2022/09/fin2ndgame02.png)
+
 トーナメント表
 
 第2回目となる今大会はひとりの欠場者もなく開催できました。
@@ -41,7 +45,7 @@ GAME URL
 優勝は[Torikami](https://twitter.com/ru%5Fki%5Fk)さんでした！  
 おめでとうございます！
 
-Boo Chang
+![](/wp-content/uploads/2022/09/boo-chang-150x150.png)Boo Chang
 
 凄いボクセルを作っているのでチェックしてみてください。
 
@@ -84,13 +88,17 @@ Torikamiさんのファンアートコンペ応募作品は[ココ](/1st%5Ffanar
 
  参加賞：限定NFT 1体(HoneHone)
 
+![](/wp-content/uploads/2022/09/HoneHone.png)
+
 HoneHone
 
-だいだいまる
+![](/wp-content/uploads/2022/06/b592a50150e9acdce012528b9147102c-150x150.png)だいだいまる
 
 参加賞NFTはBattleHero内で使えます。
 
 ## 最後に｜第2回最強ヒーロー決定戦
+
+![](/wp-content/uploads/2022/09/fin2ndgame01-1024x538.png)
 
 第1回大会の反省点を活かし第2回大会はDaidaimaruを中心に運営側もしっかりと準備をして挑みました。  
 運営に関わってくれたDAOメンバーの方々お疲れさまでした。
@@ -110,10 +118,12 @@ Pixel Heroes Game公式Twitter
 
 * [Twitter](https://twitter.com/pixelheroesgame)
 
-だいだいまる
+![](/wp-content/uploads/2022/06/b592a50150e9acdce012528b9147102c-150x150.png)だいだいまる
 
 次回の開催はTwitterでお知らせします。
 
 あわせて読みたい 
+
+![](/wp-content/uploads/2022/09/BattleHeroeseye-300x185.jpg)
 
 [【3分でわかる】Pixel Heroes Game『Battle Heroes』](/battleheroes/) 2022年1月に発起人のBoo Changを中心に走り出したPixel HeroesのGame化プロジェクトは2022年9月現在、プロトタイプながら1体1のバトルを楽しめるゲームとして遊ぶことが…

@@ -16,6 +16,8 @@ draft: false
 
 ## Pixel Heroes DAO四半期MVPレポート
 
+![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
+
 2022年4/12〜4/24の日程で開催されました。
 
 ### イベントの発案はアイデアマンのあの人
@@ -57,7 +59,11 @@ M V P : 0.07ETH
 * Suuei
 * Samurai1
 
+![](/wp-content/uploads/2022/04/1stMPV01-1024x961.jpg)
+
 ７名以上の候補者が出たので👍による投票が行われました。
+
+![](/wp-content/uploads/2022/04/1stMPV02-1024x219.jpg)
 
 実績についてはコチラを参照
 
@@ -138,15 +144,21 @@ M V P : 0.07ETH
 
 なりタイ園長の日記帳 
 
+![](https://naritai-hojosen.com/wp-content/uploads/2022/02/c6820fd94535c33ba21e01c3e25389cf.png)
+
 [【メンバー紹介】低迷期にあっても「Pixel Heroes（ピクセルヒーローズ）」を信じ、支え続けてきたヒーロー…](https://naritai-hojosen.com/phhero1/3542/) こんにちは、なりタイ園長です。 この記事を書いた人 【プロフィール】 ✔ NFTコレクター/マーケター ✔ Twitterフォロワー4,300人以上 ✔ Pixel Heroes DAOとTHE CITYのコア… 
 
 なりタイ園長の日記帳 
+
+![](https://naritai-hojosen.com/wp-content/uploads/2022/02/993037310be761b0530c88d2a60b63d8.jpg)
 
 [【メンバー紹介】低迷期にあっても「Pixel Heroes（ピクセルヒーローズ）」を信じ、支え続けてきたヒーロー…](https://naritai-hojosen.com/phhero2/3544/) 「Pixel Heroes」の低迷期を支えてきたメンバー紹介記事の後編。 
 
 ### ガバナンス投票での最終決戦！
 
 4/21〜4/24 1:00の期間にガバナンス投票で決戦が行われた結果がコチラ↓
+
+![](/wp-content/uploads/2022/04/1stMPV03.jpg)
 
 | 最終候補者     | 獲得票数 | 投票人数 |
 | --------- | ---- | ---- |
@@ -173,13 +185,13 @@ Crypto Ninjaコラボリリースに向けて少しでも盛り上がっても�
 コラボ、映像、ゲーム、DAOサイト、ブログ、Fanart、情報発信等、皆様が少しでも楽しんで頂ける様に今後もガヤガヤ出来れば嬉しいです。  
 皆様お疲れ様でした！
 
-侍
+![](/wp-content/uploads/2022/04/samurai-150x150.png)侍
 
 いくけんおめでとう御座います
 
 【優勝者いくけんコメント】
 
-いくけん
+![](/wp-content/uploads/2022/04/ikuken-150x150.png)いくけん
 
 MVP投票を企画、そして投票に参加してくれたみなさんありがとうございます。  
 そして、大事な票を私に投じてくださった皆様に感謝。  

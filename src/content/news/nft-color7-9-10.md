@@ -26,12 +26,14 @@ Pixel Heroes DAOでは7/9-10に開催される、NFT COLOR様のフィジカル�
 
 当日は、『なりタイ』『GMW』『Daidaimaru』『Mocha』『KEI』の5名がイベントに参加します。
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 入場無料です。
 
 Pixel Heroesシリーズのホルダーさんは、会場でPixel Heroes GAMEを遊んでもらうことで景品を配布いたします。  
 （数量限定）
+
+![](/wp-content/uploads/2022/07/gameLogo.png)
 
 ＼遊んで景品ゲット／
 
@@ -42,5 +44,7 @@ Pixel Heroes GAME
 大阪の心斎橋駅から徒歩4分『オーガニック南船場ビル 201』での開催となります。
 
 Google マップ 
+
+![](https://maps.google.com/maps/api/staticmap?center=34.6773946%2C135.4969158&zoom=17&size=900x900&language=ja&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=BQU7EKjffrEjB85ZRX8fBdqqt4s)
 
 [Google マップ](https://goo.gl/maps/XBSKy6UZDRBGkBue6) Google マップで地図を検索。乗換案内、路線図、ドライブルート、ストリートビューも。見やすい地図でお店やサービス、地域の情報を検索できます。世界地図も日本語で、旅...

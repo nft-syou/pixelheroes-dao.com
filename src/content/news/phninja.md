@@ -15,13 +15,17 @@ PixelHeroes DAO
 
 ＼0.001ETH／
 
-[](https://pcnh.pixelheroes-dao.com/)
+[![](/wp-content/uploads/2022/04/phninja06-1024x473.png)](https://pcnh.pixelheroes-dao.com/)
 
 ## Pixel Heroes✕ Crypto Ninja collaboration must sell out⁉
+
+![](/wp-content/uploads/2022/04/phninja02-1024x538.jpg)
 
 A collaboration of both collections, which are currently sold out, would inevitably sell out immediately!
 
 ### Crypto Ninja
+
+![](/wp-content/uploads/2022/04/phninja10-1024x538.jpg)
 
 Crypto Ninja is an NFT piece hosted by Ikehaya.  
 Rii2/Ritsu is in charge of the design and each is a one-of-a-kind piece.  
@@ -41,11 +45,15 @@ Translated with www.DeepL.com/Translator (free version)
 
 Pixel Heroes
 
+![](/wp-content/uploads/2022/02/unnamed-til5-614x1024.png)
+
 Sold out 1000 units in about 2 days  
 Volume trade: 7.6 ETH  
 NOV.2022 on sale
 
 Pixel Heroes X
+
+![](/wp-content/uploads/2022/02/unnamed-tile2-614x1024.png)
 
 Sold out 5555 units in about 2 months  
 Volume trade: 53 ETH  
@@ -61,6 +69,8 @@ Why don’t you join us and feel the excitement of managing NFT?
 
 Fujisan
 
+![](/wp-content/uploads/2022/04/3cc18970d954c785b95aa4e4e9fd8b21.png)
+
 Pixel Heroes X ＃Hoder
 
 The most fascinating thing about Pixel Heroes is the dot-picture characters! I fell in love at first sight with the characters who looked like the main characters in RPGs that I was so absorbed in back then that I forgot to eat! I am in the midst of a precious experience of working on the management side with a group of fun-loving people I would have never met if I had not met Pixel Heroes!  
@@ -70,12 +80,16 @@ Translated with www.DeepL.com/Translator (free version)
 
 GMW Captain
 
+![](/wp-content/uploads/2022/04/unnamed-1.png)
+
 Pixel Heroes ＃999Holder
 
 Why would I spend 0.1eth (30,000-40,000 yen), an amount that would seem like a lot of money in a normal life, on the heroes I care about in PixelHeroes…?  
 I love the heat inside DAO and the new-welcome atmosphere!
 
 Kyoaki
+
+![](/wp-content/uploads/2022/04/PHS999.png)
 
 ### You get Pixel CryptoNinja Heroes⁉
 
@@ -87,9 +101,11 @@ Kyoaki
 
 ＼0.001ETH／
 
-[](https://pcnh.pixelheroes-dao.com/)
+[![](/wp-content/uploads/2022/04/phninja06-1024x473.png)](https://pcnh.pixelheroes-dao.com/)
 
 ## What kind of NFTs can we welcome? What is the price?
+
+![](/wp-content/uploads/2022/04/phninja01-1024x538.jpg)
 
 組み合わせ例
 
@@ -127,7 +143,7 @@ Price：0.001ETH
 
 ＼0.001ETH／
 
-[](https://pcnh.pixelheroes-dao.com/)
+[![](/wp-content/uploads/2022/04/phninja06-1024x473.png)](https://pcnh.pixelheroes-dao.com/)
 
 ## At Last｜Pixel CryptoNinja Heroes
 
@@ -144,4 +160,8 @@ We will bring this project to the world with all our hearts so that you can enjo
 Project Leader  
 ikuken
 
-[](https://pcnh.pixelheroes-dao.com/)
+![](/wp-content/uploads/2022/04/phninja03-683x1024.jpg)
+
+[![](/wp-content/uploads/2022/04/phninja06-1024x473.png)](https://pcnh.pixelheroes-dao.com/)
+
+![](/wp-content/uploads/2022/04/phninja08-2-1024x538.jpg)

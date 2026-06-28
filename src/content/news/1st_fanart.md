@@ -28,6 +28,8 @@ DAO参加者は誰でも参加出来る形で開催され、16体あるオリジ
 
 ### 『Brave』の名前は『ブレイブ』に決定！
 
+![](/wp-content/uploads/2022/08/BraveNAME-1024x538.jpg)
+
 \-Brave-の選挙結果
 
 1. カイル（しじみん） 3票
@@ -66,6 +68,8 @@ DAO参加者は誰でも参加出来る形で開催され、16体あるオリジ
 6票 VS 10票で『ブレイブの勝利！』
 
 ### 『Ork』の名前は『レベリオ』に決定！
+
+![](/wp-content/uploads/2022/08/OrkNAME-1024x538.jpg)
 
 \-Ork-の選挙結果
 
@@ -137,7 +141,7 @@ Pixel Heroes DAO『コンペ作品投稿』チャンネルにツイートリン�
 
 [Pixel Heroes DAO Discord](https://discord.gg/pixelheroes)
 
-Syou
+![](/wp-content/uploads/2022/08/syou-150x150.png)Syou
 
 メンションが先でハッシュタグが後でお願いします。
 
@@ -145,12 +149,14 @@ Syou
 
 【景品】
 
+![](/wp-content/uploads/2022/08/202208fanart-1024x576.jpg)
+
 優秀賞1名：0.1ETH +《PHXのレジェンドヒーローを初期PH風にしたヒーロー》  
 優秀賞1名：0.05ETH + 《Pixel Heroes X 1体》  
 ブレイブ賞/レベリオ賞：Pixel Crypto Ninja Heroes 各1体  
 参加賞：全員 《Pixel Heroesで開発中のゲーム、Battle Herosで登場するモンスターをNFT化！》
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 8/25に景品が追加されました！
 
@@ -180,6 +186,8 @@ GiveawayにPixelheroesのアカウントのFollow も付け加えていただけ
 
 ## 最後に｜Pixel Heroes Xファンアートコンペ
 
+![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
+
 2021年12月にリリースされ、これまでIP化されていなかったオリジナルキャラの名前や背景の物語が作られていきます。
 
 Pixel Heroes Xのオリジナルキャラは16体。
@@ -191,6 +199,8 @@ Pixel Heroes Xのオリジナルキャラは16体。
 いくけん・nosenosora・Kuro・Tenpapa・Daidaimaru・なりタイ・Mochaもか
 
 あわせて読みたい 
+
+![](/wp-content/uploads/2022/07/namePJ-300x185.jpg)
 
 [PHXオリジナル個体ネーミングプロジェクト始動！](/phx-name/) 2022年7月22日Pixel Heroes DAOのDiscord内で新プロジェクトが立ち上がりました。 プロジェクト名は、 PHXオリジナル個体ネーミングプロジェクト（仮） プロジェクトリ… 
 

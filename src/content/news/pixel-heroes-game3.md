@@ -10,7 +10,7 @@ Pixel Heroes主催のゲーム大会の開催が決定！
 
 過去2回にわたって行われたGAME大会が今回は32名のトーナメントになって帰ってきました。
 
-なりタイ
+![](/wp-content/uploads/2022/05/naritai-150x150.png)なりタイ
 
 参加者にはVillains ALをお渡しします。
 
@@ -19,6 +19,8 @@ Pixel Heroes主催のゲーム大会の開催が決定！
 Pixel Heroes DAO
 
 ## 参加概要｜Pixel Heroesゲーム大会
+
+![](/wp-content/uploads/2022/07/Game1200-630-1024x538.jpg)
 
 ### 開催日時
 
@@ -35,7 +37,7 @@ Pixel Crypto Ninja Heroes
 
 ・一度でもゲームで遊んだことがある人。
 
-Boo Chang
+![](/wp-content/uploads/2022/09/boo-chang-150x150.png)Boo Chang
 
 当日までに練習しておいてください。
 
@@ -49,7 +51,11 @@ Boo Chang
 
 ### 景品
 
+![](/wp-content/uploads/2023/03/akunin.jpg)
+
 景品モンスターNFT
+
+![](/wp-content/uploads/2022/05/PCNH-1024x202.png)
 
 ピク忍
 
@@ -81,9 +87,11 @@ Boo Chang
 
 あわせて読みたい 
 
+![](/wp-content/uploads/2022/09/BattleHeroeseye-300x185.jpg)
+
 [【3分でわかる】Pixel Heroes Game『Battle Heroes』](/battleheroes/) 2022年1月に発起人のBoo Changを中心に走り出したPixel HeroesのGame化プロジェクトは2022年9月現在、プロトタイプながら1体1のバトルを楽しめるゲームとして遊ぶことが… 
 
-Boo Chang
+![](/wp-content/uploads/2022/09/boo-chang-150x150.png)Boo Chang
 
 上の記事で遊び方を確認できます。
 
@@ -117,6 +125,8 @@ ALは重複OKですか？
 
 ## エントリーフォーム｜Pixel Heroesゲーム大会
 
+![](/wp-content/uploads/2023/03/game3.jpg)
+
 【応募締め切り】3/15（水）23：59
 
 【エントリー者発表】3/18（土）
@@ -141,6 +151,8 @@ Pixel Heroes DAO
 5. ゲームの模様をTwitterスペースやYoutube配信いたしますのでご了承ください。
 6. [参加条件](#s1)は確認しましたか？
 
+![](/wp-content/uploads/2023/03/game3-2-1024x505.png)
+
 ### エントリーフォーム
 
 応募締め切り：3/15 23：59
@@ -148,5 +160,7 @@ Pixel Heroes DAO
 読み込んでいます… 
 
 あわせて読みたい 
+
+![](/wp-content/uploads/2022/09/game2ndeye-300x169.jpg)
 
 [【終了】第2回Pixel Heroes GAME大会](/fin2ndgame/) Pixel Heroes Game『Battle Heroes』の第2回大会が開催されました。 第2回最強ヒーロー決定戦として開催された今大会は16名によって争われました。 ＼Battle Heroes／ G…

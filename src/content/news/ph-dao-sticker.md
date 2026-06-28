@@ -16,6 +16,8 @@ Pixel Heroes DAO最古参のひとりでスタンプ製作者の”Mochaもか�
 
 ## PH-DAOで使えるスタンプ
 
+![](/wp-content/uploads/2022/06/407a5693da978f839338976233e9157e-1024x683.jpg)
+
 Pixel Heroes DAOにはスタンプがあるの？  
 使い方のわからないものがあるんだけど…..？
 
@@ -59,6 +61,8 @@ GAMEプロジェクトで活躍する『Boo Chang』が眠いときに使う口�
 
 ## PH-DAOで使える絵文字
 
+![](/wp-content/uploads/2022/06/emoji01.jpg)
+
 [＃Heroスタンプ製作所](https://discord.gg/v32jct7ExF)でHEROの画像を貼って依頼することで自分のHEROをスタンプにしてもらうことができます。
 
 上図のように使うことで自分のHEROが喋っているように使えます。
@@ -78,6 +82,8 @@ GAMEプロジェクトで活躍する『Boo Chang』が眠いときに使う口�
 
 ## 最後に｜PH-DAOのスタンプ事情
 
+![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
+
 ### 他にもある専門用語
 
 他にも、  
@@ -87,7 +93,7 @@ GAMEプロジェクトで活躍する『Boo Chang』が眠いときに使う口�
 『隊長』＝GMWさんのニックネーム  
 （Twitterで”ピクセルヒーローズ広め隊”をやっています）
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 命名者はもかなのにゃー🌈
 

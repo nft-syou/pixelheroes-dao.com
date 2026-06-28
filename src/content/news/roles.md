@@ -8,6 +8,8 @@ draft: false
 
 ## ホルダーロール
 
+![](/wp-content/uploads/2022/05/collabland-join-1024x535.jpg)
+
 『[#collabland-join](https://discord.gg/xzf6eZ3BDS)』のチャンネルでメタマスクのウォレットを接続することで得られるロール。
 
 ■ ロール一覧と付与条件  
@@ -57,6 +59,8 @@ Pixel Crypto Ninja Heroes 1体以上
 
 ## 誰でも獲得可能なロール
 
+![](/wp-content/uploads/2022/05/get-skill-roles-1024x1015.jpg)
+
 [get-roles](https://discord.gg/SHafTf7BAM)で該当するスタンプをクリックすることで獲得できるロールになります。
 
 ### スキルロール
@@ -95,6 +99,8 @@ Pixel Crypto Ninja Herosプロジェクトのロールです。
 
 ## その他のロール
 
+![](/wp-content/uploads/2022/05/Mee6-lv20-1024x300.png)
+
 PH-DAOではMEE6というBotを導入しているのでDAO内で発言することによってLevelが上がっていきます。
 
 LV２０に達すると好きな職業に転職することが可能！  
@@ -113,6 +119,6 @@ LV２０に達すると好きな職業に転職することが可能！
 
 『＃マーダ神殿』のチャンネルで、神官による儀式を受けることで名前の文字を好きな色に設定してもらうことが可能です。
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 [#bot](https://discord.gg/MnTq5KHGr6)で『!rank』と入力することで現在のLVが確認できます。

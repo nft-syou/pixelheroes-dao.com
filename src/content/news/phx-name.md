@@ -18,9 +18,11 @@ PHXオリジナル個体ネーミングプロジェクト（仮）
 
 ## ネーミングプロジェクトの目的と目標
 
+![](/wp-content/uploads/2022/07/name001-1024x538.jpg)
+
 PHXのIP化を強化するためにオリジナル個体に名前と職業、簡単な設定を作りたいと思います。
 
-GMW隊長
+![](/wp-content/uploads/2022/07/PHX0001-150x150.png)GMW隊長
 
 軽率にやります！
 
@@ -40,6 +42,8 @@ GMW隊長
 
 ### Ailen
 
+![](/wp-content/uploads/2022/07/Ailen.png)
+
 HAED:None
 
 BODY:None
@@ -51,6 +55,8 @@ L-Arm:None
 R-arm:None
 
 ### Brave
+
+![](/wp-content/uploads/2022/07/BRAVE.png)
 
 HAED:Brave Head
 
@@ -64,6 +70,8 @@ R-arm:Iron shield
 
 ### Dark Knight
 
+![](/wp-content/uploads/2022/07/Dark-Knight.png)
+
 HAED:Dard Knight Head
 
 BODY:Human
@@ -75,6 +83,8 @@ L-Arm:Pasonous Sword
 R-arm:None
 
 ### Devil
+
+![](/wp-content/uploads/2022/07/Devil.png)
 
 HAED:Devil
 
@@ -90,6 +100,8 @@ Pet:Dark Dragon
 
 ### Grambler
 
+![](/wp-content/uploads/2022/07/Gambler.png)
+
 HAED:Long Hair
 
 BODY:Human
@@ -101,6 +113,8 @@ L-Arm:Pick
 R-arm:None
 
 ### Iron
+
+![](/wp-content/uploads/2022/07/Iron.png)
 
 HAED:Iron Head
 
@@ -114,6 +128,8 @@ R-arm:Heavy Shield
 
 ### Legend
 
+![](/wp-content/uploads/2022/07/LEGEND.png)
+
 HAED:Legend Head
 
 BODY:Human
@@ -125,6 +141,8 @@ L-Arm:Legend Sword
 R-arm:Legend Shield
 
 ### Lion
+
+![](/wp-content/uploads/2022/07/Lion.png)
 
 HAED:Lion Head
 
@@ -138,6 +156,8 @@ R-arm:Axe
 
 ### Ninja
 
+![](/wp-content/uploads/2022/07/Ninja.png)
+
 HAED:Ninja Head
 
 BODY:Human
@@ -149,6 +169,8 @@ L-Arm:Shuriken
 R-arm:None
 
 ### Orc
+
+![](/wp-content/uploads/2022/07/Ork.png)
 
 HAED:Ork Head
 
@@ -162,6 +184,8 @@ R-arm:Whip
 
 ### Red Knight
 
+![](/wp-content/uploads/2022/07/Red-Knight.png)
+
 HAED:Red Knight Head
 
 BODY:Human
@@ -173,6 +197,8 @@ L-Arm:Flame Sword
 R-arm:Gold Shield
 
 ### Sage
+
+![](/wp-content/uploads/2022/07/Sage.png)
 
 HAED:Green Head
 
@@ -188,6 +214,8 @@ Pet:Fairy x2
 
 ### Vampire
 
+![](/wp-content/uploads/2022/07/Vampire.png)
+
 HAED:Vampire Head
 
 BODY:Necromancer
@@ -202,6 +230,8 @@ Pet:Bat
 
 ### Villager
 
+![](/wp-content/uploads/2022/07/Villager.png)
+
 HAED:Gold Head
 
 BODY:Human
@@ -214,6 +244,8 @@ R-arm:None
 
 ### Wizard
 
+![](/wp-content/uploads/2022/07/Wizard.png)
+
 HAED:Wizard Head
 
 BODY:Necromancer
@@ -225,6 +257,8 @@ L-Arm:Greed Rod
 R-arm:None
 
 ### Zombie
+
+![](/wp-content/uploads/2022/07/Zomgie.png)
 
 HAED:Zombie Head
 
@@ -241,6 +275,8 @@ R-arm:None
 
 ## 最後に｜PHXネーミングプロジェクト
 
+![](/wp-content/uploads/2022/07/Name001-1-1024x576.jpg)
+
 まずはのBraveとOrkから決めていきたいと思います。
 
 [コチラ](https://docs.google.com/spreadsheets/d/13PvYyRTM-ik2a8gkbiTbA4V1qzwSb8XUDG37oDvcy%5Fs/edit?usp=sharing)からGoogleのスプレッドシートに書き込んでいってください。  
@@ -256,5 +292,7 @@ Pixel Heroes DAO に参加している方は投票に参加できます。
 右手と左手が反対なことに気がついた人はPixel Heroes通です。
 
 あわせて読みたい 
+
+![](/wp-content/uploads/2022/08/2022.08fanatt-300x185.jpg)
 
 [第１回Pixel Heroes DAOファンアートコンペ開催！](/1st%5Ffanart/) 2022/08/16にPixel Heroes Xのオリジナルキャラである『Brave』『Ork』の名前がDAO内の選挙で決定しました。 それに伴い、2022/08/16〜2022/09/10までファンアートコン…

@@ -16,7 +16,9 @@ Pixel Heroes DAO
 
 ## Pixel Heroes Xオリジナル個体『ギャンブラー』『ヴァンパイア』
 
-なりタイ
+![](/wp-content/uploads/2022/10/Fd_EImzagAAqQ4u-1024x576.jpg)
+
+![](/wp-content/uploads/2022/05/naritai-150x150.png)なりタイ
 
 名付け親になりタイ！
 
@@ -28,7 +30,11 @@ Pixel Heroes DAO
 
 ### 『ギャンブラー』
 
+![](/wp-content/uploads/2022/10/name2-01-1024x538.png)
+
 ### 『ヴァンパイア』
+
+![](/wp-content/uploads/2022/10/name2-02-1024x538.png)
 
 ### 【終了】参加方法
 
@@ -42,6 +48,8 @@ DAO内で投票が行われ最終決戦に各３つの候補が決まりまし�
 
 ### 『ギャンブラー』最終候補
 
+![](/wp-content/uploads/2022/07/Gambler.png)
+
 スクロールできます 
 
 | 名前    | 由来                   |
@@ -51,6 +59,8 @@ DAO内で投票が行われ最終決戦に各３つの候補が決まりまし�
 | ベガス   | ギャンブル→カジノといえばラスベガスから |
 
 ### 『ヴァンパイア』最終候補
+
+![](/wp-content/uploads/2022/07/Vampire.png)
 
 スクロールできます 
 
@@ -64,15 +74,19 @@ DAO内で投票が行われ最終決戦に各３つの候補が決まりまし�
 
 [~~投票する~~](https://docs.google.com/forms/d/e/1FAIpQLSerndfPXTsgn676%5FHUGtaJbHTS5Z9b0hM2zDcJXgYeP61iiHg/viewform)
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 10/16 20時まで！
 
 ## 結果発表｜『PHX』ネーミングプロジェクト第二弾
 
+![](/wp-content/uploads/2022/07/Gambler.png)
+
 ギャンブラー
 
 ブラッドレイ
+
+![](/wp-content/uploads/2022/07/Vampire.png)
 
 ヴァンパイア
 
@@ -82,11 +96,13 @@ Mochaもか
 
 ## ファンアートコンペも開催予定！
 
+![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
+
 2021年12月にリリースされ、これまでIP化されていなかったオリジナルキャラのネーミング投票第２弾！
 
 採用された方には特別なロールが付与されます。
 
-ノセノソラ
+![](/wp-content/uploads/2022/10/nosenosora-150x150.png)ノセノソラ
 
 ネーミング採用者にはGodfatherのロールがつきます！
 
@@ -97,5 +113,7 @@ Pixel Heroes Xのオリジナルキャラは16体。
 [Pixel Heroes DAO Discord](https://discord.gg/pixelheroes)
 
 あわせて読みたい 
+
+![](/wp-content/uploads/2022/08/2022.08fanatt-300x185.jpg)
 
 [第１回Pixel Heroes DAOファンアートコンペ開催！](/1st%5Ffanart/) 2022/08/16にPixel Heroes Xのオリジナルキャラである『Brave』『Ork』の名前がDAO内の選挙で決定しました。 それに伴い、2022/08/16〜2022/09/10までファンアートコン…

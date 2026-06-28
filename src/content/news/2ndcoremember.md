@@ -10,7 +10,11 @@ draft: false
 
 任期終了に伴い第2期コアメンバーの募集が行われ18名がコアメンバーとして承認されました。
 
+![](/wp-content/uploads/2022/05/syou.png)
+
 代表：syou
+
+![](/wp-content/uploads/2022/04/ikuken.png)
 
 代表：いくけん
 
@@ -24,11 +28,17 @@ DAOへ問い合わせは『[いくけん](https://twitter.com/ikuken%5Fbsk)』�
 
 \-経理担当-
 
+![](/wp-content/uploads/2022/09/wanisan.png)
+
 [wanisan](https://twitter.com/wanisan%5Friot)
 
 \-Discordサーバー担当-
 
+![](/wp-content/uploads/2022/09/suuei.png)
+
 Suuei
+
+![](/wp-content/uploads/2022/05/syou.png)
 
 syou
 
@@ -37,15 +47,23 @@ syou
 
 \-日本語Mod-
 
+![](/wp-content/uploads/2022/09/3cc18970d954c785b95aa4e4e9fd8b21.png)
+
 [FUJISAN](https://twitter.com/Axie%5FFujisan)
 
 \-dot painter-
+
+![](/wp-content/uploads/2022/09/7f234a88345c6556163c4c29cc976d25.png)
 
 [shima\_nft](https://twitter.com/nft%5Fshima)
 
 \-エンジニア-
 
+![](/wp-content/uploads/2022/09/edy.png)
+
 eny
+
+![](/wp-content/uploads/2022/09/dfe1acaf7fe7cc88e9c160ac26b2560b.png)
 
 black-shiba
 
@@ -56,15 +74,23 @@ black-shiba
 
 \-ピクチェン-
 
+![](/wp-content/uploads/2022/04/ikuken.png)
+
 [いくけん](https://twitter.com/ikuken%5Fbsk)
 
 \-GAME PJ-
+
+![](/wp-content/uploads/2022/09/boo-chang.png)
 
 [Boo Cháng ](https://twitter.com/booandchang)
 
 \-Voxel PJ-
 
+![](/wp-content/uploads/2022/09/tenpapa.png)
+
 tenpapa
+
+![Daidaimaru](/wp-content/uploads/2022/06/178-1.png)
 
 Daidaimaru
 
@@ -73,9 +99,13 @@ Daidaimaru
 
 \-Villains PJ-
 
+![](/wp-content/uploads/2022/05/naritai.png)
+
 [なりタイ園長](https://twitter.com/naritai%5Fhojosen)
 
 \-NFT Wars担当-
+
+![](/wp-content/uploads/2022/04/unnamed-1.png)
 
 [GMW隊長](https://twitter.com/Legend%5FGMW)
 
@@ -83,15 +113,23 @@ Daidaimaru
 
 \-公式Twitter-
 
+![](/wp-content/uploads/2022/09/koo.png)
+
 [こう| Koo](https://twitter.com/muscle%5Fotsuka)
 
 \-公式ブログ-
+
+![](/wp-content/uploads/2022/05/398.png)
 
 [Mochaもか副長](https://twitter.com/sugarbeatstyle)
 
 \-音声配信-
 
+![](/wp-content/uploads/2022/09/KURO-1.jpg)
+
 KURO’
+
+![](/wp-content/uploads/2022/04/ikuken.png)
 
 ikuken
 
@@ -101,9 +139,15 @@ ikuken
 \-IP育成-  
 （ネーミング/コンペ/アパレル/企画イベント）
 
+![](/wp-content/uploads/2022/09/nosenosora.png)
+
 nosenosora
 
+![](/wp-content/uploads/2022/05/samurai.png)
+
 samurai
+
+![](/wp-content/uploads/2022/09/ystk1860.png)
 
 ystk
 

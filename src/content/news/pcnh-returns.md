@@ -6,6 +6,14 @@ categories: ["event", "info", "pcnh"]
 draft: false
 ---
 
+![](/wp-content/uploads/2022/11/1122-2-1024x429.png)
+
+![](/wp-content/uploads/2022/05/9d4769ee8cb3652653a98b93ffbdf14c-1024x325.png)
+
+![](/wp-content/uploads/2022/05/a3d67dafc8d211dc20231e0fb7a561b2-1024x227.png)
+
+![](/wp-content/uploads/2022/05/af1544ec25497d0c523b5bc0d7d7a6af-1024x443.jpg)
+
 基本デザインはCryptoNinjaのシオンまでの31体でリリースされました。  
 組み合わせの構成は男と女で少し違います。  
 （女個体にはマスクレイヤーの有無あり）  
@@ -13,6 +21,8 @@ draft: false
 ピクチェンでは、Crypto Ninja31体に『3体』を加えた34体でジェネレイト！  
   
 背景/素体/体/頭/アクセサリー/ウエポン/ペット/クラン/（女個体の場合）マスク
+
+![](/wp-content/uploads/2022/05/PCNH-1024x202.png)
 
 [ピク忍/Opensea](https://opensea.io/ja/collection/pixel-crypto-ninja-heroes)
 
@@ -67,10 +77,20 @@ draft: false
 
 ＼画像で解説！／
 
+![](/wp-content/uploads/2022/11/1122-6.jpg)
+
 [操作方法を詳しく見てみる](https://www.canva.com/design/DAFU5ZJHivY/gl%5FWdzBpCQDun-rXGFV2Mg/view?utm%5Fcontent=DAFU5ZJHivY&utm%5Fcampaign=designshare&utm%5Fmedium=link&utm%5Fsource=publishsharelink)
 
 ## 【Pixel Crypto Ninja Heroes】  
 第2章！
+
+![](/wp-content/uploads/2022/05/a3d67dafc8d211dc20231e0fb7a561b2-edited.png)
+
+![](/wp-content/uploads/2022/11/1122-3.webp)
+
+![](/wp-content/uploads/2022/11/1122-6.png)
+
+![](/wp-content/uploads/2022/11/1122-5.png)
 
 ＼Discord／
 

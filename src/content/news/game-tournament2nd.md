@@ -13,6 +13,8 @@ Pixel Heroes Game『Battle Heroes』の第2回大会の開催が決定しまし�
 
 ## BattleHeroes 『ゲーム大会情報』
 
+![](/wp-content/uploads/2022/07/gameLogo-1-1024x527.png)
+
 16名によるトーナメント方式での開催が決定！
 
 ### 開催日時
@@ -88,5 +90,7 @@ Gameのルールがわかりません
 下の【３分でわかる】記事をお読みください。
 
 あわせて読みたい 
+
+![](/wp-content/uploads/2022/09/BattleHeroeseye-300x185.jpg)
 
 [【3分でわかる】Pixel Heroes Game『Battle Heroes』](/battleheroes/) 2022年1月に発起人のBoo Changを中心に走り出したPixel HeroesのGame化プロジェクトは2022年9月現在、プロトタイプながら1体1のバトルを楽しめるゲームとして遊ぶことが…

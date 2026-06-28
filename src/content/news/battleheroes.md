@@ -16,11 +16,13 @@ Pixel Heroes GAME【Batte Heroes】では『[Pixel Heroes NFT](https://opensea.i
 
 ## Pixel Heroes Game制作の背景/歴史
 
+![](/wp-content/uploads/2022/07/Game1200-630-1024x538.jpg)
+
 2022年01月08日（土）にDiscord内のボイスチャットにてBoo Channg/Edyが中心となりPixel HeroesのNFTで遊べるGameの開発を進めていくことが決定。
 
 この時期はPixel Heroesにとっては運営譲渡前の暗黒期で、VCには現代表のSyouをはじめ現コアメンバーの多くが参加していました。
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 KEIさんがPHXの絵師であることがこのVCで初めて明かされました。
 
@@ -99,25 +101,41 @@ KEIさんがPHXの絵師であることがこのVCで初めて明かされまし
 
 Boo Chang
 
+![](/wp-content/uploads/2022/09/boo-chang.png)
+
 ・ゲームプログラマー  
 edy
+
+![](/wp-content/uploads/2022/09/edy.png)
 
 ・システムデザイナー  
 なりタイ  
 DAOメンバー
 
+![](/wp-content/uploads/2022/03/naritai.png)
+
 ・サウンドクリエーター  
 GMW
 
+![](/wp-content/uploads/2022/04/unnamed-1.png)
+
 Mochaもか
+
+![](/wp-content/uploads/2022/05/398.png)
 
 ・GAME広報  
 Daidaimaru
 
+![Daidaimaru](/wp-content/uploads/2022/06/178.png)
+
 KURO’
+
+![](/wp-content/uploads/2022/09/KURO.jpg)
 
 ・動画ストリーマー  
 おらゆー。
+
+![](/wp-content/uploads/2022/09/461orayuu.png)
 
 ロゴとショート動画は動画制作部のfen777/HiPAiN作。
 
@@ -137,9 +155,15 @@ UIデザイナー・プログラマーなど専門性の高い人だけでなく
 
 <https://game.pixelheroes-dao.com/>
 
+![](/wp-content/uploads/2022/09/BattleHeroes05-1024x638.jpg)
+
 ウォレットを接続
 
+![](/wp-content/uploads/2022/09/BattleHeroes06-1024x564.jpg)
+
 好きな名前に変更が可能
+
+![](/wp-content/uploads/2022/09/BattleHeroes08-1024x716.jpg)
 
 ゲームとは関係ありませんがレア度も見れます。
 
@@ -149,17 +173,27 @@ UIデザイナー・プログラマーなど専門性の高い人だけでなく
 
 [ ピク忍図鑑 ](/pcnh-picturebook/) 
 
+![](/wp-content/uploads/2022/09/BattleHeroes07-1024x564.jpg)
+
 ゲーム開始！
+
+![](/wp-content/uploads/2022/09/BattleHeroes09-1024x801.jpg)
 
 対戦相手が居ない時は自動でCPUバトルに
 
+![](/wp-content/uploads/2022/09/BattleHeroes10-1024x837.jpg)
+
 攻撃/魔法/防御/回復
+
+![](/wp-content/uploads/2022/09/BattleHeroes11-1024x828.jpg)
 
 ステータスを見て戦略を立てよう！
 
-Boo Chang
+![](/wp-content/uploads/2022/09/boo-chang-150x150.png)Boo Chang
 
 プロパティも見れますがステータスとは関係ありません。
+
+![](/wp-content/uploads/2022/09/BattleHeroes12-1024x828.jpg)
 
 モンスターはPH絵師KEI作
 
@@ -173,11 +207,13 @@ Boo Chang
 
 勝者にはEXP＝3、敗者にもEXP＝1がもらえます。
 
-Boo Chang
+![](/wp-content/uploads/2022/09/boo-chang-150x150.png)Boo Chang
 
 ~~CPU戦でEXPは稼げません。~~
 
 ### 攻撃
+
+![](/wp-content/uploads/2022/09/BattleHeroes01-1024x538.jpg)
 
 ◆攻撃
 
@@ -191,6 +227,8 @@ Boo Chang
 
 ### 魔法
 
+![](/wp-content/uploads/2022/09/BattleHeroes02-1024x538.jpg)
+
 ◆魔法（ピク忍は忍術）
 
 ・相手に大ダメージ。  
@@ -198,6 +236,8 @@ Boo Chang
 ・使用回数は1回のみ。
 
 ### 防御
+
+![](/wp-content/uploads/2022/09/BattleHeroes03-1024x538.jpg)
 
 ◆防御
 
@@ -209,14 +249,18 @@ Boo Chang
 └ 確定クリティカルのターンに「攻撃」を選択した場合のみ発動。  
 ・使用回数は無制限。
 
+![](/wp-content/uploads/2022/09/BattleHeroes13-1024x956.jpg)
+
 ### 回復
+
+![](/wp-content/uploads/2022/09/BattleHeroes04-1024x538.jpg)
 
 ◆回復
 
 ・HP を回復  
 ・使用回数は1回のみ
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 回復ミスは致命傷….
 

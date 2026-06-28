@@ -12,10 +12,14 @@ Pixel Cryto Ninja Heroesの詳細は[コチラ](/lp/pcnh/)。
 
 ## Pixel Crypto Ninja Heroesの発売日は？
 
+![](/wp-content/uploads/2022/05/pcnh-sale01.png)
+
 プレセールとパブリックセールではURLが違います。  
 プレセールのURLは当日発表されます。
 
 ### 【最速】プレセール｜5/22（日）9:00
+
+![](/wp-content/uploads/2022/05/pcnh-sale02-2.png)
 
 対象者：  
 ・Pixel Heroes – Pixel Heroes X のホルダー  
@@ -29,6 +33,8 @@ Discord内の特設チャンネルにてURLを公開。
 
 ### 【60分後】プレセール追加案内枠｜5/22（日）10：00
 
+![](/wp-content/uploads/2022/05/pcnh-sale03-2.png)
+
 対象者：  
 ・Cryto Ninja DAO の＠世話忍 ロール保持者
 
@@ -38,6 +44,8 @@ Discord内の特設チャンネルにてURLを公開。
 （青色リンクからDiscordに参加できます。）
 
 ### 【90分後】プレセール追加案内枠｜5/22（日）10：30
+
+![](/wp-content/uploads/2022/05/pcnh-sale04-2.png)
 
   
 対象者：  
@@ -50,6 +58,8 @@ Discord内の特設チャンネルにてURLを公開。
 （青色リンクからDiscordに参加できます。）
 
 ### 【同夜】パブリックセール｜5/22（日）20：00
+
+![](/wp-content/uploads/2022/05/pcnh-sale05-2.png)
 
 対象者：  
 希望者全員
@@ -91,11 +101,13 @@ Openseaで２次流通での購入が可能です。
 プレセールとパブリックセールではURLが違います。  
 プレセールのURLは当日発表されます。
 
-いくけん
+![](/wp-content/uploads/2022/04/ikuken-150x150.png)いくけん
 
 PHホルダーの方はPH DAO内でHolderロールを獲得しておいてください。
 
 ##  追加情報｜ Pixel Crypto Ninja Heroes
+
+![](/wp-content/uploads/2022/05/e799fa90f9d1c7411cf1ee6168053d86.png)
 
 ### 最速での購入方法
 
@@ -120,15 +132,19 @@ PHホルダーの方はPH DAO内でHolderロールを獲得しておいてくだ
 > 
 > — AG ❘ 理想の自分を手に入れる (@AG\_\_NFT) [May 20, 2022](https://twitter.com/AG%5F%5FNFT/status/1527525169249497088?ref%5Fsrc=twsrc%5Etfw)
 
-いくけん
+![](/wp-content/uploads/2022/04/ikuken-150x150.png)いくけん
 
 5/22(日)8：40頃に、このようなマークのついたチャンネルが対象者にだけ見える形で出現します。
 
+![](/wp-content/uploads/2022/05/IMG_6861.jpg)
+
 あわせて読みたい 
+
+![](/wp-content/uploads/2022/05/PCNH_Samune-2-300x186.jpg)
 
 [完売【Pixel Cryto Ninja Heroes】PH DAOプロジェクト第一弾！](/lp/pcnh/) 今回のコラボプロジェクトをリリースする目的もこの DAOの理念の延長線上にあります。旧運営より無償譲渡され完全にDAO化された Pixel Heroes DAO にとって最初のプロジ… 
 
-Mocha
+![](/wp-content/uploads/2022/05/398-150x150.png)Mocha
 
 わからないことがあればPixel Heroes DAOで聞いてください。
 
@@ -160,7 +176,7 @@ yasuki（ゾウつかい）
 
 TwitterのGiveawayリンクになってます21日の夜まで開催中！
 
-なりタイ
+![](/wp-content/uploads/2022/05/naritai-150x150.png)なりタイ
 
 PH DAOの波乱万丈ストーリー(T\_T)
 
@@ -170,5 +186,7 @@ PH DAOの波乱万丈ストーリー(T\_T)
 > — なりタイ園長🦁 (@naritai\_hojosen) [May 17, 2022](https://twitter.com/naritai%5Fhojosen/status/1526590278810816513?ref%5Fsrc=twsrc%5Etfw)
 
 あわせて読みたい 
+
+![](/wp-content/uploads/2022/05/PCNH_Samune-2-300x186.jpg)
 
 [完売【Pixel Cryto Ninja Heroes】PH DAOプロジェクト第一弾！](/lp/pcnh/) 今回のコラボプロジェクトをリリースする目的もこの DAOの理念の延長線上にあります。旧運営より無償譲渡され完全にDAO化された Pixel Heroes DAO にとって最初のプロジ…

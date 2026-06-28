@@ -14,6 +14,8 @@ Pixel Heroes やPixel Heroes Xをお持ちの方は誰でも参加費・事前�
 
 ## 概要｜Pixel Heroes 総選挙
 
+![](/wp-content/uploads/2022/03/2-1024x576.jpg)
+
 どこかで聞いたこと聞いたことのあるような企画。
 
 そう、あのA○B総選挙をPixel Heroesで行います！
@@ -23,6 +25,8 @@ Pixel Heroes やPixel Heroes Xをお持ちの方は誰でも参加費・事前�
 上位入賞者には賞金を出しちゃいますって神企画の開催が決定いたしました。
 
 ### 開催場所＆日時
+
+![](/wp-content/uploads/2022/03/3-2-1024x576.jpg)
 
 Pixel Heroes DAOのDiscord内特設チャンネルにて開催します。
 
@@ -37,6 +41,8 @@ DAOへは[コチラ](https://discord.gg/4NEaFgRM)から
 
 ### 入賞賞金あり！
 
+![](/wp-content/uploads/2022/03/4-1024x576.jpg)
+
 入賞者にはPixel Heroes DAOより賞金が贈られます。
 
 優勝者：20MATIC
@@ -50,13 +56,13 @@ DAOへは[コチラ](https://discord.gg/4NEaFgRM)から
 
 まつーんさん
 
-[](https://opensea.io/collection/pixelheroesx-perlerbeads)
+[![](/wp-content/uploads/2022/03/mtu-n.png)](https://opensea.io/collection/pixelheroesx-perlerbeads)
 
 \[Pixel Heroes X Perler Beads\]
 
 Mochaさん
 
-[](https://opensea.io/collection/samuraizoo2nd)
+[![](/wp-content/uploads/2022/03/szc.png)](https://opensea.io/collection/samuraizoo2nd)
 
 「CatDinosaurRangers\]
 
@@ -80,10 +86,14 @@ Mochaさん
 
 ## エントリー例を紹介
 
+![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
+
 ここではタイプ別に３例を紹介します。  
 自分の投票の結果を左右するヒーローのアピールポイントの参考にしてください。
 
 ### 例１：とにかく素材で勝負
+
+![](/wp-content/uploads/2022/03/naritai.png)
 
 PHS＃１
 
@@ -91,6 +101,8 @@ PHS＃１
 よろしくお願いします。
 
 ### 例２：しっかりアピール
+
+![](/wp-content/uploads/2022/03/PHX0000.jpg)
 
 PHX0000
 
@@ -100,6 +112,8 @@ PHX００００
 ③両手に武器。攻撃こそ最大の防御！
 
 ### 例３：ネタに走る
+
+![](/wp-content/uploads/2022/03/PHS767.png)
 
 PHS767
 
@@ -112,6 +126,8 @@ PHS＃767
 ワンチャン狙いで無言での出場もお待ちしております。
 
 ## たくさんの応募お待ちしております｜Pixel Heroes 総選挙
+
+![](/wp-content/uploads/2022/03/2-1024x576.jpg)
 
 第１回大会なので多少のトラブル・不手際があるかもしれませんが、大目に見てくれる心の広いヒーローの参加をお待ちしております。
 

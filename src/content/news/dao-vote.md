@@ -12,6 +12,8 @@ Pixel Heroes DAOは旧運営よりホルダーに譲渡された2022年2月に�
 
 ## PH-DAOのガバナンス投票について
 
+![](/wp-content/uploads/2022/08/touhyou02-1024x538.png)
+
 ### 投票力は？
 
 2022年８月までは、Pixel Heroesを1体所持で【2票】・Pixel Heroes Xを1体所持で【1票】が投票力として反映されていました。
@@ -29,7 +31,7 @@ Pixel Crypto Ninja Heroes・・・1体【1票】
 《5×8+10×4+10×1=90票》  
 投票力は90になります。
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 投票力の違いは、1次販売時の価格に由来しているのにゃー。
 
@@ -59,17 +61,19 @@ Pixel Crypto Ninja Heroes・・・0.001ETH（約250円）
 
 ・フィジカルイベントへの出展費用。
 
-いくけん
+![](/wp-content/uploads/2022/04/ikuken-150x150.png)いくけん
 
 ピク忍のPolygon VS ETHは接戦でした。
 
 ## 最後に｜PH-DAOのガバナンス投票とは？
 
+![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
+
 DAOの資産を動かす時にはガバナンス投票が必須になります。
 
 〇〇をやってみたいけど資金が….なんて時は起案してみてください。
 
-Mochaもか
+![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
 否決されたことが無いので見てみたい！
 

@@ -41,6 +41,8 @@ draft: false
 <https://opensea.io/assets/matic/0xe72323d7900f26d13093cafe76b689964cc99ffc/522>  
 リンク↑の最後の数字がHEROの#（ナンバー）です。
 
+![](/wp-content/uploads/2022/06/38d42ecfc56f60b4183c98bc61810f3a-1-1024x576.png)
+
 ## Pixel Heroes 図鑑 番外編
 
 「Pixel Heroes NFT」1,000体には、**実はレアが存在するんです…。**  

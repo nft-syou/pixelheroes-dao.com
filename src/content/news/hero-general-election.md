@@ -14,9 +14,13 @@ Pixel Heroes DAO内で第一回ヒーロー総選挙が開催されました。
 
 なりタイ園長の日記帳 
 
+![](https://naritai-hojosen.com/wp-content/uploads/2022/03/3b5f84bd11bbcd97cca3512b03130518.png)
+
 [「Pixel Heroes（ピクセルヒーローズ）」初の大型イベント「ヒーロー総選挙」に参加！企画したのはみなさん…](https://naritai-hojosen.com/phvote/4392/) 【NFT】「Pixel Heroes」初の大型ホルダーイベント「ヒーロー総選挙」がPixel Heroes DAO内で開催されました！結果をまとめただけでなく、開催の経緯やDAOの楽しみ方なども… 
 
 ## 開催の経緯【Pixel Heroes杯】第一回ヒーロー総選挙
+
+![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
 
 発案は[なりタイ](https://twitter.com/naritai%5Fhojosen)さんの2022/03/04の発言から始まりました。
 
@@ -85,6 +89,8 @@ DAO活性化案を出す”なりタイ”発言
 初めての大会ということで手探り状態での開催となりました。
 
 ## 大会当日【Pixel Heroes杯】第一回ヒーロー総選挙
+
+![](/wp-content/uploads/2022/03/3-2-1024x576.jpg)
 
 大会のルール
 
@@ -186,6 +192,8 @@ feb｜kyoaki｜ystk
 
 ## 結果発表
 
+![](/wp-content/uploads/2022/03/4-1024x576.jpg)
+
 最終エントリー数は61！  
 想定の倍のヒーローに参加していただけました。
 
@@ -208,13 +216,21 @@ feb｜kyoaki｜ystk
 自投票と複数投票がありましたが、このような結果に！  
 ３位以下は接戦となり、先にエントリーした方が有利に働きました。
 
+![](/wp-content/uploads/2022/03/G7-1024x538.jpg)
+
 PHDAO神７
 
 #### 優勝作品-bab\_psychedelco
 
+![](/wp-content/uploads/2022/03/1vote1-1024x716.png)
+
 ２位-kyoaki
 
+![](/wp-content/uploads/2022/03/1vote2-1024x739.png)
+
 ３位-Mochaもか
+
+![](/wp-content/uploads/2022/03/1vote3-1024x753.png)
 
 ### クリエーター特別賞
 
@@ -222,9 +238,13 @@ PHDAO神７
 
 まつーんさん
 
+![](/wp-content/uploads/2022/03/mtu-n.png)
+
 [Pixel Heroes X Peler Beads](https://opensea.io/collection/pixelheroesx-perlerbeads)
 
 もかさん
+
+![](/wp-content/uploads/2022/03/szc.png)
 
 [CatDinosaurRangers](https://opensea.io/collection/samuraizoo2nd)
 
@@ -232,9 +252,13 @@ PHDAO神７
 
 まつーん賞：ystkさんとkikuさんの２名
 
+![](/wp-content/uploads/2022/03/votem1.gif)
+
 画像は商品イメージです
 
 ystkさん
+
+![](/wp-content/uploads/2022/03/votem2.gif)
 
 画像は商品イメージです
 
@@ -242,9 +266,13 @@ KIKUさん
 
 もか賞：Dainさん
 
+![](/wp-content/uploads/2022/03/cdr0006-1024x538.jpg)
+
 画像はイメージです
 
 いくけん賞：ICHIFIJIさん
+
+![](/wp-content/uploads/2022/03/1votei1.jpg)
 
 いくけんさんが自身のコレクションから急遽提供してくれました。
 
@@ -293,6 +321,8 @@ KIKUさん
 
 ## 最後に｜ヒーロー総選挙次回開催は⁉
 
+![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
+
 初めての開催と言うことで問題も発生しましたが盛況のうちに無事に終えることができました。
 
 参加していただいたみなさんありがとうございました。
@@ -321,5 +351,7 @@ Pixel Heroes DAO
 ＼PHS＃１・総選挙発案者なりタイさんの総選挙記事はコチラ／
 
 なりタイ園長の日記帳 
+
+![](https://naritai-hojosen.com/wp-content/uploads/2022/03/3b5f84bd11bbcd97cca3512b03130518.png)
 
 [「Pixel Heroes（ピクセルヒーローズ）」初の大型イベント「ヒーロー総選挙」に参加！企画したのはみなさん…](https://naritai-hojosen.com/phvote/4392/) 【NFT】「Pixel Heroes」初の大型ホルダーイベント「ヒーロー総選挙」がPixel Heroes DAO内で開催されました！結果をまとめただけでなく、開催の経緯やDAOの楽しみ方なども…

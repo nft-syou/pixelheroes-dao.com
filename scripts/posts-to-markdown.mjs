@@ -50,6 +50,14 @@ for (const [slug, meta] of Object.entries(META)) {
   // - 目次: アーカイブで内部リンクが剥がれ見出し「目次」だけ残るため .p-toc を丸ごと削除。
   // - 関連記事: 本文埋め込みの投稿リスト(.p-postListWrap/.p-postList)と関連記事(.p-relatedPosts)を削除。
   el.querySelectorAll(".p-toc, .p-postListWrap, .p-postList, .p-relatedPosts").forEach((n) => n.remove());
+  // SWELL lazyload を解除: プレースホルダ src(data:gif)を実URL(data-src)へ戻す。
+  // これをしないと本文画像がすべて欠落する。data-srcset も実URLへ。
+  el.querySelectorAll("img").forEach((img) => {
+    const ds = img.getAttribute("data-src");
+    if (ds) img.setAttribute("src", ds);
+    const dss = img.getAttribute("data-srcset");
+    if (dss) img.setAttribute("srcset", dss);
+  });
   const rawMd = nhm.translate(el.innerHTML).trim();
   const md = rawMd.replace(/https?:\/\/www\.pixelheroes-dao\.com/g, "");
   const fm = [
