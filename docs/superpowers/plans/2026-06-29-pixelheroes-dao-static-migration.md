@@ -32,7 +32,18 @@
 ニュース記事（Content Collections に移植する 23 件・スラッグ維持で `/<slug>/`）:
 `pcnh-returns`, `pixel-heroes-game3`, `phxname02`, `fin2ndgame`, `2ndcoremember`, `game-tournament2nd`, `battleheroes`, `1st_fanart`, `dao-vote`, `phx-name`, `phvillains-start`, `nft-color7-9-10`, `pcnh-picturebook`, `phx-picturebook`, `pixel-heroes-picturebook`, `ph-dao-sticker`, `roles`, `pcnh-sale-info`, `2022-1st-dao-mvp`, `phninja`, `hero-general-election`, `general-election1`, `kitasin-ehon`
 
-> グローバルナビは PROJECT / DAO / ROAD MAP / FAQ の 4 項目。`PROJECT` のリンク先は sitemap に専用ページが無いため、トップ（またはトップ内アンカー）の可能性が高い。**Task 2 のクロールで nav の実 href を確定**させる。
+グローバルナビ（SWELL テーマ、確定済み）:
+| ラベル | href | 実体 |
+|---|---|---|
+| PROJECT | `/category/project/` | カテゴリーアーカイブ |
+| DAO | `/category/dao/` | カテゴリーアーカイブ |
+| ROAD MAP | `/road-map/` | 固定ページ |
+| FAQ | `/faq/` | 固定ページ |
+
+カテゴリーアーカイブ（Task 8.5 で生成・非空 8 種、1 ページ 10 件・新しい順、`/page/N/` 形式）:
+`/category/dao/`(+`/page/2/`), `/category/event/`(+`/page/2/`), `/category/info/`(+`/page/2/`), `/category/project/`, `/category/phx/`, `/category/pcnh/`, `/category/phs/`, `/category/villans/`
+
+> `/dao-work/` 固定ページはナビの DAO（=`/category/dao/`）とは**別物**。前者は「DAO 運営方針」の単独ページ、後者は dao カテゴリー記事一覧。両方を維持する。
 
 ---
 
@@ -56,6 +67,8 @@
 │  ├ pages/index.astro / *.astro     … 固定ページ
 │  ├ pages/[slug].astro              … ニュース個別（スラッグ維持で root 出力）
 │  ├ pages/kijiitiran.astro          … ニュース一覧
+│  ├ pages/category/[category]/[...page].astro … カテゴリーアーカイブ（ページネーション）
+│  ├ data/categories.ts             … カテゴリースラッグ→表示名
 │  ├ content/news/*.md               … ニュース 23 記事
 │  └ content/config.ts               … news コレクションのスキーマ
 ├ public/
@@ -385,20 +398,24 @@ const img = ogImage ? new URL(ogImage, Astro.site).href : undefined;
 
 ```astro
 ---
-// 現行ヘッダーを移植。nav の href は migration-checklist のメモに従う。
+// 現行ヘッダー(SWELL)を移植。グローバルナビの href は現行と一致させる:
+//   PROJECT  -> /category/project/   (カテゴリーアーカイブ)
+//   DAO      -> /category/dao/       (カテゴリーアーカイブ)
+//   ROAD MAP -> /road-map/
+//   FAQ      -> /faq/
 ---
 <header class="site-header">
-  <!-- TODO(実装時): _archive の <header>...</header> をそのまま貼り付ける -->
+  <!-- 実装時: _archive/pages/index/index.html の <header>...</header> markup を移植 -->
   <nav>
-    <a href="/">PROJECT</a>
-    <a href="/dao-work/">DAO</a>
+    <a href="/category/project/">PROJECT</a>
+    <a href="/category/dao/">DAO</a>
     <a href="/road-map/">ROAD MAP</a>
     <a href="/faq/">FAQ</a>
   </nav>
 </header>
 ```
 
-> 注: コメントの貼り付け元は `_archive/pages/index.html` の実 markup。プレースホルダの nav は確定 href で置換すること。
+> 注: 貼り付け元は `_archive/pages/index/index.html` の実 markup（SWELL テーマ）。nav の href は上記の現行値に合わせること。ロゴ/ハンバーガー等の付随要素も現行どおり移植する。
 
 - [ ] **Step 4: `SiteFooter.astro` を作成**
 
@@ -488,6 +505,7 @@ const news = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     thumbnail: z.string().optional(),
+    categories: z.array(z.string()).default([]), // カテゴリースラッグ (project/dao/info/event/phx/phs/pcnh/villans)
     draft: z.boolean().default(false),
   }),
 });
@@ -526,58 +544,83 @@ git commit -m "feat: define news content collection schema"
 
 - [ ] **Step 1: HTML 本文 → Markdown 変換スクリプトを作成**
 
-WordPress 記事 HTML から本文・タイトル・日付・OGP 画像を抜き、frontmatter 付き Markdown を生成する。本文の HTML→MD 変換は `node-html-markdown` を使う。
+本文は SWELL テーマの本文コンテナ `<div class="post_content">` を DOM パーサ（`node-html-parser`）で抽出し、`node-html-markdown` で Markdown 化する。**日付とカテゴリは WP REST API（`/wp-json/wp/v2/posts` ・ `/categories`）由来の確定マップ `META` から付与**する（投稿に `article:published_time` メタが無いため。日付は本文 `<time class="c-postTitle__date">` とも一致）。
 
-Run: `npm install -D node-html-markdown`
+Run: `npm install -D node-html-parser node-html-markdown`
 
 ```js
 // scripts/posts-to-markdown.mjs
+// _archive の各記事HTMLから .post_content を Markdown 化し、
+// 日付/カテゴリは WP REST API 由来の確定マップ(META)から付与する。
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { join } from "node:path";
+import { parse } from "node-html-parser";
 import { NodeHtmlMarkdown } from "node-html-markdown";
 
-const SLUGS = [
-  "pcnh-returns","pixel-heroes-game3","phxname02","fin2ndgame","2ndcoremember",
-  "game-tournament2nd","battleheroes","1st_fanart","dao-vote","phx-name",
-  "phvillains-start","nft-color7-9-10","pcnh-picturebook","phx-picturebook",
-  "pixel-heroes-picturebook","ph-dao-sticker","roles","pcnh-sale-info",
-  "2022-1st-dao-mvp","phninja","hero-general-election","general-election1","kitasin-ehon",
-];
+// slug -> { date, cats }  ※ WP REST API 由来・確定値（カテゴリは category スラッグ）
+const META = {
+  "pcnh-returns":            { date: "2023-03-25", cats: ["event","info","pcnh"] },
+  "pixel-heroes-game3":      { date: "2023-03-03", cats: ["event"] },
+  "phxname02":               { date: "2022-10-04", cats: ["dao","event","phx"] },
+  "fin2ndgame":              { date: "2022-09-24", cats: ["dao","event","info"] },
+  "2ndcoremember":           { date: "2022-09-16", cats: ["dao","info"] },
+  "game-tournament2nd":      { date: "2022-09-09", cats: ["dao","event","info"] },
+  "battleheroes":            { date: "2022-09-07", cats: ["dao","info","phx","phs","pcnh"] },
+  "1st_fanart":              { date: "2022-08-17", cats: ["dao","event","info","phx"] },
+  "dao-vote":                { date: "2022-08-11", cats: ["dao","info"] },
+  "phx-name":                { date: "2022-07-22", cats: ["dao","event","phx","project"] },
+  "phvillains-start":        { date: "2022-07-06", cats: ["project","villans"] },
+  "nft-color7-9-10":         { date: "2022-07-05", cats: ["dao","event","info"] },
+  "pcnh-picturebook":        { date: "2022-06-23", cats: ["project","pcnh"] },
+  "phx-picturebook":         { date: "2022-06-23", cats: ["phx","project"] },
+  "pixel-heroes-picturebook":{ date: "2022-06-16", cats: ["phs","project"] },
+  "ph-dao-sticker":          { date: "2022-06-12", cats: ["dao"] },
+  "roles":                   { date: "2022-05-31", cats: ["dao"] },
+  "pcnh-sale-info":          { date: "2022-05-17", cats: ["info","project","pcnh"] },
+  "2022-1st-dao-mvp":        { date: "2022-04-25", cats: ["dao","event","info"] },
+  "phninja":                 { date: "2022-04-23", cats: ["info","project","pcnh"] },
+  "hero-general-election":   { date: "2022-03-13", cats: ["event","info"] },
+  "general-election1":       { date: "2022-03-09", cats: ["event","info"] },
+  "kitasin-ehon":            { date: "2022-03-03", cats: ["dao"] },
+};
 
-const pick = (h, re) => (h.match(re) || [])[1] || "";
+const stripOrigin = (u) => u.replace(/^https?:\/\/[^/]+/, "");
+const attr = (h, re) => (h.match(re) || [])[1] || "";
+
 await mkdir("src/content/news", { recursive: true });
+const nhm = new NodeHtmlMarkdown();
 
-for (const slug of SLUGS) {
+for (const [slug, meta] of Object.entries(META)) {
   const html = await readFile(join("_archive/pages", slug, "index.html"), "utf8");
-  const title = pick(html, /<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']*)/i)
-             || pick(html, /<title>([^<]*)<\/title>/i);
-  const date = pick(html, /<meta[^>]+property=["']article:published_time["'][^>]+content=["']([^"']*)/i).slice(0, 10);
-  const thumb = pick(html, /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']*)/i)
-                  .replace(/^https?:\/\/[^/]+/, "");
-  // 本文抽出: WordPress テーマの本文コンテナを対象にする（実装時にセレクタを確認）
-  const body = pick(html, /<article[\s\S]*?>([\s\S]*?)<\/article>/i) || "";
-  const md = NodeHtmlMarkdown.translate(body);
+  const root = parse(html);
+  const title = attr(html, /<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']*)/i)
+             || (root.querySelector("h1.c-postTitle__ttl")?.text || "").trim();
+  const thumb = stripOrigin(attr(html, /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']*)/i));
+  const el = root.querySelector(".post_content");
+  if (!el) { console.error("NO .post_content:", slug); continue; }
+  const md = nhm.translate(el.innerHTML).trim();
   const fm = [
     "---",
-    `title: ${JSON.stringify(title.trim())}`,
-    `date: ${date || "2022-01-01"}`,
+    `title: ${JSON.stringify(title)}`,
+    `date: ${meta.date}`,
     thumb ? `thumbnail: ${JSON.stringify(thumb)}` : null,
+    `categories: [${meta.cats.map((c) => JSON.stringify(c)).join(", ")}]`,
     "draft: false",
     "---",
     "",
-    md.trim(),
+    md,
     "",
   ].filter((l) => l !== null).join("\n");
   await writeFile(join("src/content/news", `${slug}.md`), fm);
-  console.log("md ok:", slug, "| date:", date, "| title:", title.slice(0, 30));
+  console.log("md ok:", slug, "|", meta.date, "| cats:", meta.cats.join(","), "|", title.slice(0, 28));
 }
-console.log(`\nDone. ${SLUGS.length} posts.`);
+console.log(`\nDone. ${Object.keys(META).length} posts.`);
 ```
 
 - [ ] **Step 2: 変換を実行**
 
 Run: `node scripts/posts-to-markdown.mjs`
-Expected: `md ok: <slug>` が 23 行、`src/content/news/*.md` が 23 件生成。`date`/`title` が空でないこと（空なら Step 1 の本文/メタ抽出セレクタを `_archive` の実 HTML に合わせて修正）。
+Expected: `md ok: <slug>` が 23 行（`NO .post_content` が出ないこと）、`src/content/news/*.md` が 23 件生成。各行に date と cats が表示される。
 
 - [ ] **Step 3: 抜けや崩れを 3 件サンプリングして手直し**
 
@@ -609,6 +652,7 @@ git commit -m "feat: convert 23 WordPress posts to Markdown content collection"
 ---
 import { getCollection, getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { CATEGORY_NAMES } from "../data/categories.ts";
 
 export async function getStaticPaths() {
   const posts = await getCollection("news", ({ data }) => !data.draft);
@@ -620,17 +664,27 @@ const post = await getEntry("news", slug);
 const { Content } = await post.render();
 ---
 <BaseLayout title={post.data.title} ogImage={post.data.thumbnail}>
-  <article>
-    <h1>{post.data.title}</h1>
-    <time datetime={post.data.date.toISOString()}>
-      {post.data.date.toLocaleDateString("ja-JP")}
-    </time>
-    <Content />
+  <article class="single-post">
+    <header>
+      <div class="post-cats">
+        {post.data.categories.map((c) => (
+          <a href={`/category/${c}/`}>{CATEGORY_NAMES[c] ?? c}</a>
+        ))}
+      </div>
+      <h1>{post.data.title}</h1>
+      <time datetime={post.data.date.toISOString().slice(0, 10)}>
+        {post.data.date.toLocaleDateString("ja-JP")}
+      </time>
+    </header>
+    <div class="post_content">
+      <Content />
+    </div>
   </article>
 </BaseLayout>
 ```
 
 > `trailingSlash: 'always'` + ディレクトリ出力により `/battleheroes/` 形式で出力され、現行 URL と一致する。静的 `.astro` ページ（faq 等）は単一セグメント `[slug]` より優先されるため衝突しない。
+> **完全再現の注意**: 本文ラッパを SWELL と同じ `class="post_content"` にして `global.css` の本文スタイルを当てる。タイトル/日付/カテゴリーバッジ部分の class も、現行記事（`_archive/pages/<slug>/index.html` の `c-postTitle` 周辺）に合わせて調整する。
 
 - [ ] **Step 2: 一覧ページ（`/kijiitiran/`）を作成**
 
@@ -672,6 +726,116 @@ Expected: `dist/battleheroes/index.html` と `dist/kijiitiran/index.html` が存
 ```bash
 git add src/pages/[slug].astro src/pages/kijiitiran.astro
 git commit -m "feat: add news index and per-post pages with preserved slugs"
+```
+
+---
+
+### Task 8.5: カテゴリーアーカイブページ（ページネーション付き）
+
+**Files:**
+- Create: `src/pages/category/[category]/[...page].astro`
+- Create: `src/data/categories.ts`（スラッグ→表示名マップ）
+
+現行ナビの PROJECT / DAO はカテゴリーアーカイブ。各記事のカテゴリーバッジも `/category/<slug>/` を指すため、**非空カテゴリー 8 種すべて**のアーカイブを生成し、URL を現行（WordPress）と一致させる。1 ページ 10 件・新しい順。2 ページ目以降は `/category/<slug>/page/2/` 形式。
+
+非空カテゴリー（WP REST 由来）: `dao`(13) `event`(11) `info`(13) `project`(7) `phx`(5) `pcnh`(5) `phs`(2) `villans`(1)。10 件超の `dao`/`event`/`info` のみ 2 ページ目あり。
+
+- [ ] **Step 1: カテゴリー表示名マップを作成**
+
+```ts
+// src/data/categories.ts — WP の category 名（/wp-json/wp/v2/categories 由来）
+export const CATEGORY_NAMES: Record<string, string> = {
+  dao: "DAO",
+  event: "EVENT",
+  info: "info.",
+  project: "PROJECT",
+  phx: "PixeHeroes X",
+  phs: "Pixel Heroes",
+  pcnh: "ピク忍",
+  villans: "Villains",
+};
+export const CATEGORY_SLUGS = Object.keys(CATEGORY_NAMES);
+```
+
+- [ ] **Step 2: アーカイブページを作成（手動ページング＝URL を `/page/N/` に一致）**
+
+```astro
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { CATEGORY_NAMES, CATEGORY_SLUGS } from "../../../data/categories.ts";
+
+const PAGE_SIZE = 10;
+
+export async function getStaticPaths() {
+  const all = await getCollection("news", ({ data }) => !data.draft);
+  const paths = [];
+  for (const slug of CATEGORY_SLUGS) {
+    const posts = all
+      .filter((p) => p.data.categories.includes(slug))
+      .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+    const totalPages = Math.max(1, Math.ceil(posts.length / PAGE_SIZE));
+    for (let i = 0; i < totalPages; i++) {
+      const pageNum = i + 1;
+      paths.push({
+        // page1 -> /category/<slug>/ , page2 -> /category/<slug>/page/2/
+        params: { category: slug, page: pageNum === 1 ? undefined : `page/${pageNum}` },
+        props: {
+          slug,
+          posts: posts.slice(i * PAGE_SIZE, (i + 1) * PAGE_SIZE),
+          current: pageNum,
+          totalPages,
+        },
+      });
+    }
+  }
+  return paths;
+}
+
+const { slug, posts, current, totalPages } = Astro.props;
+const name = CATEGORY_NAMES[slug];
+const base = `/category/${slug}/`;
+const pageHref = (n: number) => (n === 1 ? base : `${base}page/${n}/`);
+---
+<BaseLayout title={`${name} | Pixel Heroes DAO`}>
+  <h1>{name}</h1>
+  <ul class="news-list">
+    {posts.map((p) => (
+      <li>
+        <a href={`/${p.slug}/`}>
+          {p.data.thumbnail && <img src={p.data.thumbnail} alt="" loading="lazy" />}
+          <span>{p.data.date.toLocaleDateString("ja-JP")}</span>
+          <span>{p.data.title}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  {totalPages > 1 && (
+    <nav class="pagination">
+      {Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => (
+        n === current ? <span>{n}</span> : <a href={pageHref(n)}>{n}</a>
+      ))}
+    </nav>
+  )}
+</BaseLayout>
+```
+
+> URL 検証: `[...page]` は rest パラメータなので `page/2` を渡すと `/category/<slug>/page/2/` が出力され、WordPress のページURLと一致する。`page` が `undefined` の行は `/category/<slug>/` を出力する。
+
+- [ ] **Step 3: ビルドして URL を確認**
+
+Run: `npm run build && ls dist/category/dao dist/category/dao/page/2 dist/category/villans`
+Expected: `dist/category/dao/index.html`・`dist/category/dao/page/2/index.html`・`dist/category/villans/index.html` が存在。10 件超カテゴリー（dao/event/info）のみ `page/2` が出る。
+
+- [ ] **Step 4: 一覧カードの見た目を現行に合わせる**
+
+現行カテゴリーページ（例 `https://www.pixelheroes-dao.com/category/dao/`）と並べ、カード/ページネーションの class を SWELL の markup に合わせて調整し `global.css` を当てる。
+
+- [ ] **Step 5: コミット**
+
+```bash
+git add src/pages/category src/data/categories.ts
+git commit -m "feat: add paginated category archive pages for all categories"
 ```
 
 ---
