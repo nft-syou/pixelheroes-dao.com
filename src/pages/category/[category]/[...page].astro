@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PostListCard from "../../../components/PostListCard.astro";
 import { CATEGORY_NAMES, CATEGORY_SLUGS } from "../../../data/categories.ts";
 
 export async function getStaticPaths() {
@@ -33,24 +34,22 @@ const name = CATEGORY_NAMES[slug];
 const base = `/category/${slug}/`;
 const pageHref = (n: number) => (n === 1 ? base : `${base}page/${n}/`);
 ---
-<BaseLayout title={`${name} | Pixel Heroes DAO`}>
-  <h1>{name}</h1>
-  <ul class="news-list">
-    {posts.map((p) => (
-      <li>
-        <a href={`/${p.slug}/`}>
-          {p.data.thumbnail && <img src={p.data.thumbnail} alt="" loading="lazy" />}
-          <span>{p.data.date.toLocaleDateString("ja-JP")}</span>
-          <span>{p.data.title}</span>
-        </a>
-      </li>
-    ))}
-  </ul>
-  {totalPages > 1 && (
-    <nav class="pagination">
-      {Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => (
-        n === current ? <span>{n}</span> : <a href={pageHref(n)}>{n}</a>
-      ))}
-    </nav>
-  )}
+<BaseLayout title={`${name} | Pixel Heroes DAO`} pageTitle={name} mainClass="l-mainContent">
+  <div class="l-mainContent__inner">
+    <div class="p-archiveHead"><h1 class="p-archiveHead__title c-pageTitle__inner">{name}</h1></div>
+    <div class="p-postListWrap">
+      <ul class="p-postList -type-card -pc-col3 -sp-col1">
+        {posts.map((p) => <PostListCard post={p} />)}
+      </ul>
+    </div>
+    {totalPages > 1 && (
+      <div class="c-pagination">
+        <ol class="c-pagination__list">
+          {Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => (
+            <li>{n === current ? <span class="c-pagination__item -current">{n}</span> : <a class="c-pagination__item" href={pageHref(n)}>{n}</a>}</li>
+          ))}
+        </ol>
+      </div>
+    )}
+  </div>
 </BaseLayout>

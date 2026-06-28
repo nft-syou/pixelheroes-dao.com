@@ -1,7 +1,7 @@
 ---
 import { getCollection, getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { CATEGORY_NAMES } from "../data/categories.ts";
+import { CATEGORY_NAMES, CATEGORY_IDS } from "../data/categories.ts";
 
 // Multi-page posts: maps slug → total number of parts (including part 1)
 const NEXTPAGE_COUNTS: Record<string, number> = {
@@ -20,29 +20,47 @@ export async function getStaticPaths() {
 const { slug } = Astro.params;
 const post = await getEntry("news", slug);
 const { Content } = await post.render();
+
+const cleanTitle = post.data.title.replace(/\s*[|｜]\s*Pixel Heroes DAO.*$/, "").trim();
+const d = post.data.date;
+const iso = d.toISOString().slice(0, 10);
+const dateJa = d.toLocaleDateString("ja-JP", { year: "numeric", month: "numeric", day: "numeric" });
 ---
-<BaseLayout title={post.data.title} ogImage={post.data.thumbnail}>
-  <article class="single-post">
-    <header>
-      <div class="post-cats">
-        {post.data.categories.map((c) => (
-          <a href={`/category/${c}/`}>{CATEGORY_NAMES[c] ?? c}</a>
-        ))}
+<BaseLayout title={post.data.title} ogImage={post.data.thumbnail} pageTitle={cleanTitle} mainClass="l-mainContent l-article">
+  <div class="l-mainContent__inner">
+    <article>
+      <div class="p-articleHead c-postTitle">
+        <h1 class="c-postTitle__ttl">{cleanTitle}</h1>
+        <time class="c-postTitle__date u-thin" datetime={iso} aria-hidden="true">
+          <span class="__y">{d.getFullYear()}</span>
+          <span class="__md">{d.getMonth() + 1}/{d.getDate()}</span>
+        </time>
       </div>
-      <h1>{post.data.title}</h1>
-      <time datetime={post.data.date.toISOString().slice(0, 10)}>
-        {post.data.date.toLocaleDateString("ja-JP")}
-      </time>
-    </header>
-    <div class="post_content">
-      <Content />
-    </div>
-  </article>
-  {NEXTPAGE_COUNTS[slug] && (
-    <nav class="page-links">
-      {Array.from({ length: NEXTPAGE_COUNTS[slug] }, (_, i) => i + 1).map((n) => (
-        n === 1 ? <span>{n}</span> : <a href={`/${slug}/${n}/`}>{n}</a>
-      ))}
-    </nav>
-  )}
+      <div class="p-articleMetas -top">
+        <div class="p-articleMetas__termList c-categoryList">
+          {post.data.categories.map((c) => (
+            <a class="c-categoryList__link hov-flash-up" href={`/category/${c}/`} data-cat-id={CATEGORY_IDS[c]}>{CATEGORY_NAMES[c] ?? c}</a>
+          ))}
+        </div>
+        <div class="p-articleMetas__times c-postTimes u-thin">
+          <time class="c-postTimes__posted icon-posted" datetime={iso} aria-label="公開日">{dateJa}</time>
+        </div>
+      </div>
+      {post.data.thumbnail && (
+        <figure class="p-articleThumb"><img src={post.data.thumbnail} alt="" class="p-articleThumb__img" sizes="(min-width: 960px) 960px, 100vw" /></figure>
+      )}
+      <div class="post_content">
+        <Content />
+      </div>
+      {NEXTPAGE_COUNTS[slug] && (
+        <div class="c-pagination">
+          <ol class="c-pagination__list">
+            {Array.from({ length: NEXTPAGE_COUNTS[slug] }, (_, i) => i + 1).map((n) => (
+              <li>{n === 1 ? <span class="c-pagination__item -current">{n}</span> : <a class="c-pagination__item" href={`/${slug}/${n}/`}>{n}</a>}</li>
+            ))}
+          </ol>
+        </div>
+      )}
+    </article>
+  </div>
 </BaseLayout>

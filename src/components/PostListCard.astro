@@ -1,0 +1,45 @@
+---
+// SWELL アーカイブ用ポストカード（p-postList__item）。news コレクションのエントリを描画。
+import { CATEGORY_NAMES, CATEGORY_IDS } from "../data/categories.ts";
+import type { CollectionEntry } from "astro:content";
+interface Props { post: CollectionEntry<"news">; }
+const { post } = Astro.props;
+
+const firstCat = post.data.categories?.[0];
+const catName = firstCat ? (CATEGORY_NAMES[firstCat] ?? firstCat) : "";
+const catId = firstCat ? CATEGORY_IDS[firstCat] : undefined;
+
+// 本文(Markdown)から抜粋テキストを生成
+const excerpt = (post.body || "")
+  .replace(/```[\s\S]*?```/g, " ")
+  .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+  .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+  .replace(/<[^>]+>/g, " ")
+  .replace(/[#>*_`~|]/g, " ")
+  .replace(/\s+/g, " ")
+  .trim()
+  .slice(0, 110);
+
+const cleanTitle = post.data.title.replace(/\s*[|｜]\s*Pixel Heroes DAO.*$/, "").trim();
+const iso = post.data.date.toISOString().slice(0, 10);
+const dateStr = post.data.date.toLocaleDateString("ja-JP", { year: "numeric", month: "numeric", day: "numeric" });
+---
+<li class="p-postList__item">
+  <a href={`/${post.slug}/`} class="p-postList__link">
+    <div class="p-postList__thumb c-postThumb">
+      <figure class="c-postThumb__figure">
+        {post.data.thumbnail && <img src={post.data.thumbnail} alt="" class="c-postThumb__img u-obf-cover" sizes="(min-width: 960px) 400px, 100vw" loading="lazy" />}
+      </figure>
+      {catName && <span class="c-postThumb__cat icon-folder" data-cat-id={catId}>{catName}</span>}
+    </div>
+    <div class="p-postList__body">
+      <h2 class="p-postList__title">{cleanTitle}</h2>
+      {excerpt && <div class="p-postList__excerpt">{excerpt}</div>}
+      <div class="p-postList__meta">
+        <div class="p-postList__times c-postTimes u-thin">
+          <time class="c-postTimes__posted icon-posted" datetime={iso}>{dateStr}</time>
+        </div>
+      </div>
+    </div>
+  </a>
+</li>

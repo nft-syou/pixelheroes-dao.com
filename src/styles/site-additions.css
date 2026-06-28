@@ -1,1 +1,9 @@
 /* Net-new styles for the static migration. Prefer reusing SWELL classes. */
+
+/* 投稿ヘッダーのカテゴリーリストを現行どおり横並びにする */
+.p-articleMetas__termList.c-categoryList {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
