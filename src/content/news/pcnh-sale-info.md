@@ -124,13 +124,13 @@ PHホルダーの方はPH DAO内でHolderロールを獲得しておいてくだ
 3. [#Collabland-join](https://discord.gg/xzf6eZ3BDS)でウォレットを接続してHolderロールをゲット。
 4. プレセールの開始を待つ！
 
-> [#ピク忍](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E5%BF%8D?src=hash&ref%5Fsrc=twsrc%5Etfw) でのプレセール参加にはロールをつけとかないといけないので、お早めに準備しましょー  
+> [#ピク忍](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E5%BF%8D?src=hash&ref_src=twsrc%5Etfw) でのプレセール参加にはロールをつけとかないといけないので、お早めに準備しましょー  
 >  
-> ウォレットとの接続でつくはずなので、[#pixelhellos](https://twitter.com/hashtag/pixelhellos?src=hash&ref%5Fsrc=twsrc%5Etfw) と [#cnp](https://twitter.com/hashtag/cnp?src=hash&ref%5Fsrc=twsrc%5Etfw) それぞれの [#dao](https://twitter.com/hashtag/dao?src=hash&ref%5Fsrc=twsrc%5Etfw) にいって必ずつけきましょー  
+> ウォレットとの接続でつくはずなので、[#pixelhellos](https://twitter.com/hashtag/pixelhellos?src=hash&ref_src=twsrc%5Etfw) と [#cnp](https://twitter.com/hashtag/cnp?src=hash&ref_src=twsrc%5Etfw) それぞれの [#dao](https://twitter.com/hashtag/dao?src=hash&ref_src=twsrc%5Etfw) にいって必ずつけきましょー  
 >  
 > 皆さん親切に教えてくれると思います [pic.twitter.com/iv7il4meaX](https://t.co/iv7il4meaX)
 > 
-> — AG ❘ 理想の自分を手に入れる (@AG\_\_NFT) [May 20, 2022](https://twitter.com/AG%5F%5FNFT/status/1527525169249497088?ref%5Fsrc=twsrc%5Etfw)
+> — AG ❘ 理想の自分を手に入れる (@AG\_\_NFT) [May 20, 2022](https://twitter.com/AG__NFT/status/1527525169249497088?ref_src=twsrc%5Etfw)
 
 ![](/wp-content/uploads/2022/04/ikuken-150x150.png)いくけん
 
@@ -153,26 +153,26 @@ PHホルダーの方はPH DAO内でHolderロールを獲得しておいてくだ
 ヒーローによるGiveaway開催中！
 
 GMW隊長  
-<https://twitter.com/Legend%5FGMW/status/1526559420968484864> /終了
+<https://twitter.com/Legend_GMW/status/1526559420968484864> /終了
 
 絵師：KEI  
 <https://twitter.com/keitype1/status/1526562707226255360?s=21&t=dOKqrKotOPvI6WQwpPbivQ> /終了
 
 コアメンバー：テンパパ  
-<https://twitter.com/tenpapa%5Fnikki/status/1526543239800836096?s=21&t=QY6OGdZXEYTrToH0N7DIrQ> /終了
+<https://twitter.com/tenpapa_nikki/status/1526543239800836096?s=21&t=QY6OGdZXEYTrToH0N7DIrQ> /終了
 
 ノセノソラ  
 <https://twitter.com/nosenosora/status/1526698981023051776> /終了
 
 PCNHプロジェクトリーダー：  
 いくけん  
-<https://twitter.com/ikuken%5Fbsk/status/1527426913576570880>/終了
+<https://twitter.com/ikuken_bsk/status/1527426913576570880>/終了
 
 yasuki（ゾウつかい）  
-<https://twitter.com/zoutsukai99/status/1527311656153251840?s=21&t=cqwAm21nuNPP2xt3%5FfBRjQ>/終了
+<https://twitter.com/zoutsukai99/status/1527311656153251840?s=21&t=cqwAm21nuNPP2xt3_fBRjQ>/終了
 
 コアメンバー：なりタイ  
-<https://twitter.com/naritai%5Fhojosen/status/1527053921805533185>/終了
+<https://twitter.com/naritai_hojosen/status/1527053921805533185>/終了
 
 TwitterのGiveawayリンクになってます21日の夜まで開催中！
 
@@ -183,7 +183,7 @@ PH DAOの波乱万丈ストーリー(T\_T)
 > 1/ 22日にCryptoNinjaとのコラボコレクションがリリースされる「Pixel Heroes（以下、PH）」のこれまでの歴史を、初代「#1」ホルダーでコアメンバーでもある、なりタイが振り返ります。  
 > PHを最近知った方や、コラボに関心のある方はこのツリーを読むだけで、PHの波乱万丈の物語を知ることができます。
 > 
-> — なりタイ園長🦁 (@naritai\_hojosen) [May 17, 2022](https://twitter.com/naritai%5Fhojosen/status/1526590278810816513?ref%5Fsrc=twsrc%5Etfw)
+> — なりタイ園長🦁 (@naritai\_hojosen) [May 17, 2022](https://twitter.com/naritai_hojosen/status/1526590278810816513?ref_src=twsrc%5Etfw)
 
 あわせて読みたい 
 

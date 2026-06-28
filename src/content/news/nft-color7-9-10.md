@@ -22,7 +22,7 @@ Pixel Heroes DAOでは7/9-10に開催される、NFT COLOR様のフィジカル�
 >  
 > メタバース展示:日本NFT美術館 [pic.twitter.com/30nE6qptEz](https://t.co/30nE6qptEz)
 > 
-> — NFT COLOR (@Nftcolor22) [July 1, 2022](https://twitter.com/Nftcolor22/status/1542802922055950339?ref%5Fsrc=twsrc%5Etfw)
+> — NFT COLOR (@Nftcolor22) [July 1, 2022](https://twitter.com/Nftcolor22/status/1542802922055950339?ref_src=twsrc%5Etfw)
 
 当日は、『なりタイ』『GMW』『Daidaimaru』『Mocha』『KEI』の5名がイベントに参加します。
 

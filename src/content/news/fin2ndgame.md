@@ -42,7 +42,7 @@ GAME URL
 
 参加者のみなさんよく練習して来てくれたようで、かなりの熱戦が繰り広げられました。
 
-優勝は[Torikami](https://twitter.com/ru%5Fki%5Fk)さんでした！  
+優勝は[Torikami](https://twitter.com/ru_ki_k)さんでした！  
 おめでとうございます！
 
 ![](/wp-content/uploads/2022/09/boo-chang-150x150.png)Boo Chang
@@ -51,7 +51,7 @@ GAME URL
 
 Twitterスペースで案内をしながら準決勝からはYoutube配信も行われました。
 
-Youtube配信は[おらゆー](https://twitter.com/NFT%5Fyuuchake)が担当。
+Youtube配信は[おらゆー](https://twitter.com/NFT_yuuchake)が担当。
 
 大会終了後には優勝者のTorikamiさんにTwitterスペースに上がってもらい（任意）KURO’によるインタビューが行われました。
 
@@ -74,7 +74,7 @@ PHのNFTは持っていてのですか？
 拍手！！  
 パチパチパチ！！
 
-Torikamiさんのファンアートコンペ応募作品は[ココ](/1st%5Ffanart/2/#index%5Fid38)で見れます。
+Torikamiさんのファンアートコンペ応募作品は[ココ](/1st_fanart/2/#index_id38)で見れます。
 
 ### 賞品
 
@@ -112,7 +112,7 @@ Boo Chang・Daidaimaru・KURO’・なりタイ・Mochaもか・いくけん・�
 
 Pixel Heroes公式Twitter
 
-* [Twitter](https://twitter.com/pixelheroes%5Fnft)
+* [Twitter](https://twitter.com/pixelheroes_nft)
 
 Pixel Heroes Game公式Twitter
 

@@ -40,7 +40,7 @@ Pixel Heroes DAO
 
 スプレッドシートに記入することで参加できます。
 
-[~~スプシに記入して参加~~](https://docs.google.com/spreadsheets/d/13PvYyRTM-ik2a8gkbiTbA4V1qzwSb8XUDG37oDvcy%5Fs/edit#gid=950641097)
+[~~スプシに記入して参加~~](https://docs.google.com/spreadsheets/d/13PvYyRTM-ik2a8gkbiTbA4V1qzwSb8XUDG37oDvcy_s/edit#gid=950641097)
 
 ## 【終了】決戦投票開始！
 
@@ -72,7 +72,7 @@ DAO内で投票が行われ最終決戦に各３つの候補が決まりまし�
 
 ＼各３つの中から１つを選んでください／
 
-[~~投票する~~](https://docs.google.com/forms/d/e/1FAIpQLSerndfPXTsgn676%5FHUGtaJbHTS5Z9b0hM2zDcJXgYeP61iiHg/viewform)
+[~~投票する~~](https://docs.google.com/forms/d/e/1FAIpQLSerndfPXTsgn676_HUGtaJbHTS5Z9b0hM2zDcJXgYeP61iiHg/viewform)
 
 ![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
@@ -116,4 +116,4 @@ Pixel Heroes Xのオリジナルキャラは16体。
 
 ![](/wp-content/uploads/2022/08/2022.08fanatt-300x185.jpg)
 
-[第１回Pixel Heroes DAOファンアートコンペ開催！](/1st%5Ffanart/) 2022/08/16にPixel Heroes Xのオリジナルキャラである『Brave』『Ork』の名前がDAO内の選挙で決定しました。 それに伴い、2022/08/16〜2022/09/10までファンアートコン…
+[第１回Pixel Heroes DAOファンアートコンペ開催！](/1st_fanart/) 2022/08/16にPixel Heroes Xのオリジナルキャラである『Brave』『Ork』の名前がDAO内の選挙で決定しました。 それに伴い、2022/08/16〜2022/09/10までファンアートコン…

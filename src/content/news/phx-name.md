@@ -279,7 +279,7 @@ R-arm:None
 
 まずはのBraveとOrkから決めていきたいと思います。
 
-[コチラ](https://docs.google.com/spreadsheets/d/13PvYyRTM-ik2a8gkbiTbA4V1qzwSb8XUDG37oDvcy%5Fs/edit?usp=sharing)からGoogleのスプレッドシートに書き込んでいってください。  
+[コチラ](https://docs.google.com/spreadsheets/d/13PvYyRTM-ik2a8gkbiTbA4V1qzwSb8XUDG37oDvcy_s/edit?usp=sharing)からGoogleのスプレッドシートに書き込んでいってください。  
 （締め切りました）
 
 【終了】  
@@ -295,4 +295,4 @@ Pixel Heroes DAO に参加している方は投票に参加できます。
 
 ![](/wp-content/uploads/2022/08/2022.08fanatt-300x185.jpg)
 
-[第１回Pixel Heroes DAOファンアートコンペ開催！](/1st%5Ffanart/) 2022/08/16にPixel Heroes Xのオリジナルキャラである『Brave』『Ork』の名前がDAO内の選挙で決定しました。 それに伴い、2022/08/16〜2022/09/10までファンアートコン…
+[第１回Pixel Heroes DAOファンアートコンペ開催！](/1st_fanart/) 2022/08/16にPixel Heroes Xのオリジナルキャラである『Brave』『Ork』の名前がDAO内の選挙で決定しました。 それに伴い、2022/08/16〜2022/09/10までファンアートコン…

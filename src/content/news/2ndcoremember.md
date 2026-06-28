@@ -20,7 +20,7 @@ draft: false
 
 旧運営からのスムーズな譲渡や大方針の提示など、大活躍した『侍』さんの代表辞任により『いくけん』が共同代表に決まりました。
 
-DAOへ問い合わせは『[いくけん](https://twitter.com/ikuken%5Fbsk)』が承ります。
+DAOへ問い合わせは『[いくけん](https://twitter.com/ikuken_bsk)』が承ります。
 
 第2期コアメンバー(2022.08.24〜2023.02.24)
 
@@ -30,7 +30,7 @@ DAOへ問い合わせは『[いくけん](https://twitter.com/ikuken%5Fbsk)』�
 
 ![](/wp-content/uploads/2022/09/wanisan.png)
 
-[wanisan](https://twitter.com/wanisan%5Friot)
+[wanisan](https://twitter.com/wanisan_riot)
 
 \-Discordサーバー担当-
 
@@ -42,20 +42,20 @@ Suuei
 
 syou
 
-[Suuei ](https://twitter.com/Suuei%5Fnft)  
-[syou](https://twitter.com/nft%5Fsyou)
+[Suuei ](https://twitter.com/Suuei_nft)  
+[syou](https://twitter.com/nft_syou)
 
 \-日本語Mod-
 
 ![](/wp-content/uploads/2022/09/3cc18970d954c785b95aa4e4e9fd8b21.png)
 
-[FUJISAN](https://twitter.com/Axie%5FFujisan)
+[FUJISAN](https://twitter.com/Axie_Fujisan)
 
 \-dot painter-
 
 ![](/wp-content/uploads/2022/09/7f234a88345c6556163c4c29cc976d25.png)
 
-[shima\_nft](https://twitter.com/nft%5Fshima)
+[shima\_nft](https://twitter.com/nft_shima)
 
 \-エンジニア-
 
@@ -76,7 +76,7 @@ black-shiba
 
 ![](/wp-content/uploads/2022/04/ikuken.png)
 
-[いくけん](https://twitter.com/ikuken%5Fbsk)
+[いくけん](https://twitter.com/ikuken_bsk)
 
 \-GAME PJ-
 
@@ -94,20 +94,20 @@ tenpapa
 
 Daidaimaru
 
-[tenpapa](https://twitter.com/tenpapa%5Fnikki)  
+[tenpapa](https://twitter.com/tenpapa_nikki)  
 [Daidaimaru](https://twitter.com/DaidaimaruART)
 
 \-Villains PJ-
 
 ![](/wp-content/uploads/2022/05/naritai.png)
 
-[なりタイ園長](https://twitter.com/naritai%5Fhojosen)
+[なりタイ園長](https://twitter.com/naritai_hojosen)
 
 \-NFT Wars担当-
 
 ![](/wp-content/uploads/2022/04/unnamed-1.png)
 
-[GMW隊長](https://twitter.com/Legend%5FGMW)
+[GMW隊長](https://twitter.com/Legend_GMW)
 
 \-マーケティング担当-
 
@@ -115,7 +115,7 @@ Daidaimaru
 
 ![](/wp-content/uploads/2022/09/koo.png)
 
-[こう| Koo](https://twitter.com/muscle%5Fotsuka)
+[こう| Koo](https://twitter.com/muscle_otsuka)
 
 \-公式ブログ-
 
@@ -133,7 +133,7 @@ KURO’
 
 ikuken
 
-[KURO’](https://twitter.com/PhotoKuro%5F)  
+[KURO’](https://twitter.com/PhotoKuro_)  
 いくけん
 
 \-IP育成-  
@@ -153,7 +153,7 @@ ystk
 
 [ノセノソラ](https://twitter.com/nosenosora)  
 [samura1](https://twitter.com/samura1987)  
-[ystk](https://twitter.com/endLess%5FwaLtz%5F)
+[ystk](https://twitter.com/endLess_waLtz_)
 
 ー『侍』第1期代表辞任の挨拶ー
 

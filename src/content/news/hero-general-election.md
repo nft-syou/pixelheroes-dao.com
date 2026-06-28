@@ -22,7 +22,7 @@ Pixel Heroes DAO内で第一回ヒーロー総選挙が開催されました。
 
 ![](/wp-content/uploads/2022/02/OGP2-1024x538.png)
 
-発案は[なりタイ](https://twitter.com/naritai%5Fhojosen)さんの2022/03/04の発言から始まりました。
+発案は[なりタイ](https://twitter.com/naritai_hojosen)さんの2022/03/04の発言から始まりました。
 
 目的と狙い
 
@@ -57,7 +57,7 @@ DAO活性化案を出す”なりタイ”発言
 「起案者と実行者が同じになると誰も発言しなくなる」  
 というぶーちゃんの発言を受けて、この企画は決まったばかりのコアメンバー企画室に託されることになりました。
 
-企画部【ystk班】（コアメンバー[ystk](https://twitter.com/endLess%5FwaLtz%5F?s=20&t=oMY8VFVqds-YuCZt4c2lBQ)とサポートで[Mocha](https://twitter.com/sugarbeatstyle)）が企画を担当。  
+企画部【ystk班】（コアメンバー[ystk](https://twitter.com/endLess_waLtz_?s=20&t=oMY8VFVqds-YuCZt4c2lBQ)とサポートで[Mocha](https://twitter.com/sugarbeatstyle)）が企画を担当。  
 実行に向けて議論が交わされました。
 
 実行の際の課題
@@ -68,11 +68,11 @@ DAO活性化案を出す”なりタイ”発言
 ・日程  
 ・賞金が出ない場合の商品の準備
 
-プロモーションでは[いくけん](https://twitter.com/ikuken%5Fbsk)さんに協力してもらいました。
+プロモーションでは[いくけん](https://twitter.com/ikuken_bsk)さんに協力してもらいました。
 
-賞金のガバナンス投票案は[ふじさん](https://twitter.com/Axie%5FFujisan)が作成から起案までを完結。
+賞金のガバナンス投票案は[ふじさん](https://twitter.com/Axie_Fujisan)が作成から起案までを完結。
 
-賞金が出ないときのための商品の準備を2次創作チームで人気クリエーターの[てんぱぱ](https://twitter.com/tenpapa%5Fnikki)さん、[しまさん](https://twitter.com/nft%5Fshima)が準備してくれました。（結果出ましたー！）
+賞金が出ないときのための商品の準備を2次創作チームで人気クリエーターの[てんぱぱ](https://twitter.com/tenpapa_nikki)さん、[しまさん](https://twitter.com/nft_shima)が準備してくれました。（結果出ましたー！）
 
 企画倒れの懸念が強かったのでスピード感を重視しての開催にも関わらず、協力していただいた方に感謝いたします。
 
@@ -151,13 +151,13 @@ samurai｜奥山｜shimokin｜Boo-chang｜コタロー｜hideplus｜kemuri｜き
 
 Twitterでもストーリーが展開されていました。
 
-> #1（隊長）の物語👽🦁 [#PixelHeroesX](https://twitter.com/hashtag/PixelHeroesX?src=hash&ref%5Fsrc=twsrc%5Etfw)  
+> #1（隊長）の物語👽🦁 [#PixelHeroesX](https://twitter.com/hashtag/PixelHeroesX?src=hash&ref_src=twsrc%5Etfw)  
 >  
 > 幼少の頃から、王国騎士団の隊長の父の背中を見て育ってきた僕は、いつか自分も絶対に王国騎士団に入隊し、父みたいな勇敢な騎士になりたいと夢みていた。  
 >  
 > 父が異国を旅している時に、アイレンという種族の母と恋に落ち、産まれてきた子供。それが僕。
 > 
-> — Pixel Heroes広め隊🧙GMW隊長🫡 (@Legend\_GMW) [March 11, 2022](https://twitter.com/Legend%5FGMW/status/1502264214337261573?ref%5Fsrc=twsrc%5Etfw)
+> — Pixel Heroes広め隊🧙GMW隊長🫡 (@Legend\_GMW) [March 11, 2022](https://twitter.com/Legend_GMW/status/1502264214337261573?ref_src=twsrc%5Etfw)
 
 https://twitter.com/samura1987/status/1502552394206687232?s=20&t=saCcfoVC9VEN6PTnihRQdQ
 
@@ -311,11 +311,11 @@ KIKUさん
 > 再告知‼️  
 > まだ応募者0なので応募方法を少し変更したいと思います‼️  
 >  
-> #2812 以降の [#PixelHeroesX](https://twitter.com/hashtag/PixelHeroesX?src=hash&ref%5Fsrc=twsrc%5Etfw) の裸HEROを当て、そして@maton\_defi [@Legend\_GMW](https://twitter.com/Legend%5FGMW?ref%5Fsrc=twsrc%5Etfw) をフォローして頂いた方に、こちらの素っ裸HERO3体セットをプレゼント🎁  
+> #2812 以降の [#PixelHeroesX](https://twitter.com/hashtag/PixelHeroesX?src=hash&ref_src=twsrc%5Etfw) の裸HEROを当て、そして@maton\_defi [@Legend\_GMW](https://twitter.com/Legend_GMW?ref_src=twsrc%5Etfw) をフォローして頂いた方に、こちらの素っ裸HERO3体セットをプレゼント🎁  
 >  
-> 条件をクリアした方、DMにて連絡してください🙇‍♂️[#Giveaway](https://twitter.com/hashtag/Giveaway?src=hash&ref%5Fsrc=twsrc%5Etfw) [#nft](https://twitter.com/hashtag/nft?src=hash&ref%5Fsrc=twsrc%5Etfw) [pic.twitter.com/dS6rzs7B0T](https://t.co/dS6rzs7B0T)
+> 条件をクリアした方、DMにて連絡してください🙇‍♂️[#Giveaway](https://twitter.com/hashtag/Giveaway?src=hash&ref_src=twsrc%5Etfw) [#nft](https://twitter.com/hashtag/nft?src=hash&ref_src=twsrc%5Etfw) [pic.twitter.com/dS6rzs7B0T](https://t.co/dS6rzs7B0T)
 > 
-> — Pixel Heroes広め隊🧙GMW隊長🫡 (@Legend\_GMW) [December 24, 2021](https://twitter.com/Legend%5FGMW/status/1474366682915549195?ref%5Fsrc=twsrc%5Etfw)
+> — Pixel Heroes広め隊🧙GMW隊長🫡 (@Legend\_GMW) [December 24, 2021](https://twitter.com/Legend_GMW/status/1474366682915549195?ref_src=twsrc%5Etfw)
 
 応募者がいない理由はDMが解放されていないというGMW隊長の失態でした。
 

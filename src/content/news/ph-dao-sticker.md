@@ -104,14 +104,14 @@ GAMEプロジェクトで活躍する『Boo Chang』が眠いときに使う口�
 PHSではAlien（エイリアン）となっていますが、PHXではAilen（アイレン）とスペルミスがそのままMINTされました。  
 ピク忍では男キャラはAilen（アイレン）で、女キャラはAlien（エイリアン）になっている遊び心が反映されています。
 
-> [#PixelHeroes](https://twitter.com/hashtag/PixelHeroes?src=hash&ref%5Fsrc=twsrc%5Etfw) 豆知識💡  
-> PHでは、緑色の生物のことをエイリアンと呼んでいますが、[#PHX](https://twitter.com/hashtag/PHX?src=hash&ref%5Fsrc=twsrc%5Etfw)、[#ピク忍](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E5%BF%8D?src=hash&ref%5Fsrc=twsrc%5Etfw)（男）では、アイレンと呼んでいます‼️  
+> [#PixelHeroes](https://twitter.com/hashtag/PixelHeroes?src=hash&ref_src=twsrc%5Etfw) 豆知識💡  
+> PHでは、緑色の生物のことをエイリアンと呼んでいますが、[#PHX](https://twitter.com/hashtag/PHX?src=hash&ref_src=twsrc%5Etfw)、[#ピク忍](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E5%BF%8D?src=hash&ref_src=twsrc%5Etfw)（男）では、アイレンと呼んでいます‼️  
 > それには、理由があるんです😆  
 > PHのプロパティでは、Alienとなっていますが、PHX、ピク忍のプロパティはAilenになっているんですねー‼️  
 >  
 > 理由はリプ欄に [pic.twitter.com/fYi1ZmwjLh](https://t.co/fYi1ZmwjLh)
 > 
-> — Pixel Heroes広め隊🧙GMW隊長🫡 (@Legend\_GMW) [June 27, 2022](https://twitter.com/Legend%5FGMW/status/1541411543803654145?ref%5Fsrc=twsrc%5Etfw)
+> — Pixel Heroes広め隊🧙GMW隊長🫡 (@Legend\_GMW) [June 27, 2022](https://twitter.com/Legend_GMW/status/1541411543803654145?ref_src=twsrc%5Etfw)
 
 ### どんどん追加しよう！
 

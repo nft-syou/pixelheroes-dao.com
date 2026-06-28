@@ -47,9 +47,9 @@ draft: false
 >  
 > 👇ここから応募できます。<https://t.co/pMw4fbq9f6>  
 >  
-> 『応募期間〜4/5』[#PixelHeroes](https://twitter.com/hashtag/PixelHeroes?src=hash&ref%5Fsrc=twsrc%5Etfw) [pic.twitter.com/J7lvhYVz6v](https://t.co/J7lvhYVz6v)
+> 『応募期間〜4/5』[#PixelHeroes](https://twitter.com/hashtag/PixelHeroes?src=hash&ref_src=twsrc%5Etfw) [pic.twitter.com/J7lvhYVz6v](https://t.co/J7lvhYVz6v)
 > 
-> — Pixel Heroes (@pixelheroes\_nft) [March 25, 2023](https://twitter.com/pixelheroes%5Fnft/status/1639438926481096704?ref%5Fsrc=twsrc%5Etfw)
+> — Pixel Heroes (@pixelheroes\_nft) [March 25, 2023](https://twitter.com/pixelheroes_nft/status/1639438926481096704?ref_src=twsrc%5Etfw)
 
 ※アイテムNFTはイーサリアムチェーンのNFTです。フリーミントですが、ガス代がかかります。
 
@@ -79,7 +79,7 @@ draft: false
 
 ![](/wp-content/uploads/2022/11/1122-6.jpg)
 
-[操作方法を詳しく見てみる](https://www.canva.com/design/DAFU5ZJHivY/gl%5FWdzBpCQDun-rXGFV2Mg/view?utm%5Fcontent=DAFU5ZJHivY&utm%5Fcampaign=designshare&utm%5Fmedium=link&utm%5Fsource=publishsharelink)
+[操作方法を詳しく見てみる](https://www.canva.com/design/DAFU5ZJHivY/gl_WdzBpCQDun-rXGFV2Mg/view?utm_content=DAFU5ZJHivY&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 
 ## 【Pixel Crypto Ninja Heroes】  
 第2章！

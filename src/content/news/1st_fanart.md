@@ -10,11 +10,11 @@ draft: false
 
 それに伴い、2022/08/16〜2022/09/10までファンアートコンペが開催中です。
 
-[コンペ概要](/1st%5Ffanart/)
+[コンペ概要](/1st_fanart/)
 
-[参加者一覧](/1st%5Ffanart/2/)
+[参加者一覧](/1st_fanart/2/)
 
-[結果発表](/1st%5Ffanart/3/)
+[結果発表](/1st_fanart/3/)
 
 ## Pixel Heroes X『Brave』と『Ork』の名前は〇〇とXXに決定！
 
@@ -123,7 +123,7 @@ DAO参加者は誰でも参加出来る形で開催され、16体あるオリジ
 >  
 > 応募方法は画像を見てね✨ [pic.twitter.com/V0jys6JD21](https://t.co/V0jys6JD21)
 > 
-> — Pixel Heroes (@pixelheroes\_nft) [August 29, 2022](https://twitter.com/pixelheroes%5Fnft/status/1564171240210038784?ref%5Fsrc=twsrc%5Etfw)
+> — Pixel Heroes (@pixelheroes\_nft) [August 29, 2022](https://twitter.com/pixelheroes_nft/status/1564171240210038784?ref_src=twsrc%5Etfw)
 
 ファンアートの対象になるキャラは、名前の決まった『ブレイブ』と『レベリオ』の２体。
 
@@ -204,8 +204,8 @@ Pixel Heroes Xのオリジナルキャラは16体。
 
 [PHXオリジナル個体ネーミングプロジェクト始動！](/phx-name/) 2022年7月22日Pixel Heroes DAOのDiscord内で新プロジェクトが立ち上がりました。 プロジェクト名は、 PHXオリジナル個体ネーミングプロジェクト（仮） プロジェクトリ… 
 
-[コンペ概要](/1st%5Ffanart/)
+[コンペ概要](/1st_fanart/)
 
-[参加者一覧](/1st%5Ffanart/2/)
+[参加者一覧](/1st_fanart/2/)
 
-[結果発表](/1st%5Ffanart/3/)
+[結果発表](/1st_fanart/3/)

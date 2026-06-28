@@ -38,7 +38,7 @@ Pixel Heroes Game『Battle Heroes』の第2回大会の開催が決定しまし�
 
 Pixel Heroes公式Twitter
 
-* [Twitter](https://twitter.com/pixelheroes%5Fnft)
+* [Twitter](https://twitter.com/pixelheroes_nft)
 
 Pixel Heroes Game公式Twitter
 
@@ -46,20 +46,20 @@ Pixel Heroes Game公式Twitter
 
 ②下のツイートを『いいね＆RT』
 
-> 🎮[#BattleHeroes](https://twitter.com/hashtag/BattleHeroes?src=hash&ref%5Fsrc=twsrc%5Etfw)🎮ゲーム大会情報⚔️  
+> 🎮[#BattleHeroes](https://twitter.com/hashtag/BattleHeroes?src=hash&ref_src=twsrc%5Etfw)🎮ゲーム大会情報⚔️  
 >  
 > ✅2022年9月23日(金・祝)18時開始  
 > ✅トーナメント方式  
 > ✅賞品:  
 > 参加賞→限定NFT 1体🎁  
-> 優勝賞品→[#ピク忍](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E5%BF%8D?src=hash&ref%5Fsrc=twsrc%5Etfw) 🥷1体、[#ピクチェン](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E3%83%81%E3%82%A7%E3%83%B3?src=hash&ref%5Fsrc=twsrc%5Etfw) 招待券、優勝者ロールなど多数🔥  
+> 優勝賞品→[#ピク忍](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E5%BF%8D?src=hash&ref_src=twsrc%5Etfw) 🥷1体、[#ピクチェン](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E3%83%81%E3%82%A7%E3%83%B3?src=hash&ref_src=twsrc%5Etfw) 招待券、優勝者ロールなど多数🔥  
 > ✅参加方法:  
-> 1️⃣フォロー [@pixelheroesgame](https://twitter.com/pixelheroesgame?ref%5Fsrc=twsrc%5Etfw) [@pixelheroes\_nft](https://twitter.com/pixelheroes%5Fnft?ref%5Fsrc=twsrc%5Etfw)  
+> 1️⃣フォロー [@pixelheroesgame](https://twitter.com/pixelheroesgame?ref_src=twsrc%5Etfw) [@pixelheroes\_nft](https://twitter.com/pixelheroes_nft?ref_src=twsrc%5Etfw)  
 > 2️⃣❤️ & RT  
 >  
 > 👇申込はリプ欄へ [pic.twitter.com/RPh6mhQwz1](https://t.co/RPh6mhQwz1)
 > 
-> — Pixel Heroes Game (@pixelheroesgame) [September 8, 2022](https://twitter.com/pixelheroesgame/status/1567716098673614852?ref%5Fsrc=twsrc%5Etfw)
+> — Pixel Heroes Game (@pixelheroesgame) [September 8, 2022](https://twitter.com/pixelheroesgame/status/1567716098673614852?ref_src=twsrc%5Etfw)
 
 ③申し込みフォームから申し込み
 
