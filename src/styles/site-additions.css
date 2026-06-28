@@ -7,3 +7,14 @@
 	align-items: center;
 	gap: 6px;
 }
+
+/* 本文中の動画を width/height 固定属性のまま描画させず、レスポンシブにする
+   （SWELL/WP の動画ブロックが width="1280" height="720" 属性を持つため、
+   モバイルで横にはみ出し・縦720px固定で巨大化していた） */
+main video,
+.post_content video,
+.l-mainContent video {
+	width: 100%;
+	height: auto;
+	max-width: 100%;
+}
