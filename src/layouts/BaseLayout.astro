@@ -71,13 +71,6 @@ const bodyClass = Astro.props.bodyClass ?? (isFront
         function run(action, el) {
           if (action === "toggleMenu") {
             html.dataset.spmenu = html.dataset.spmenu === "opened" ? "closed" : "opened";
-          } else if (action === "toggleSearch") {
-            var m = document.getElementById("search_modal");
-            if (m) {
-              var open = m.classList.toggle("is-opened"); // SWELL: .c-modal.is-opened で表示
-              m.setAttribute("aria-hidden", open ? "false" : "true");
-              if (open) { var inp = m.querySelector("input"); if (inp) inp.focus(); }
-            }
           } else if (action === "pageTop") {
             window.scrollTo({ top: 0, behavior: "smooth" });
           } else if (action === "toggleAccordion") {
@@ -96,7 +89,7 @@ const bodyClass = Astro.props.bodyClass ?? (isFront
           var el = e.target.closest("[data-onclick]");
           if (!el) return;
           var action = el.getAttribute("data-onclick");
-          if (["toggleMenu", "toggleSearch", "pageTop", "toggleAccordion"].indexOf(action) > -1) {
+          if (["toggleMenu", "pageTop", "toggleAccordion"].indexOf(action) > -1) {
             e.preventDefault();
             run(action, el);
           }
