@@ -5,3 +5,11 @@
 
 # 旧 WordPress サイトマップXMLへの被リンク救済（Astro は sitemap-index.xml を生成）
 /sitemap.xml     /sitemap-index.xml    301
+
+# WordPress のネストしたカテゴリーURL（最後のカテゴリーで解決）を正規の単一カテゴリーへ
+/category/dao/event/            /category/event/       301
+/category/dao/event/page/2/     /category/event/page/2/    301
+/category/project/pcnh/         /category/pcnh/         301
+/category/project/phs/          /category/phs/          301
+/category/project/phx/          /category/phx/          301
+/category/project/villans/      /category/villans/      301
