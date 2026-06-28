@@ -10,7 +10,7 @@ draft: false
 
 ![](/wp-content/uploads/2022/05/collabland-join-1024x535.jpg)
 
-『[#collabland-join](https://discord.gg/xzf6eZ3BDS)』のチャンネルでメタマスクのウォレットを接続することで得られるロール。
+『[#collabland-join](https://discord.com/invite/psZpxxybcY)』のチャンネルでメタマスクのウォレットを接続することで得られるロール。
 
 ■ ロール一覧と付与条件  
 ※ ()内は Discord 名前の色
@@ -53,7 +53,7 @@ Pixel Crypto Ninja Heroes 1体以上
 
 ### ホルダーロールの付与手順
 
-1. [collabland-join](https://discord.gg/xzf6eZ3BDS) のlet’s goをクリックする
+1. [collabland-join](https://discord.com/invite/psZpxxybcY) のlet’s goをクリックする
 2. ウォレットを接続
 3. ロールが付与される
 
@@ -61,7 +61,7 @@ Pixel Crypto Ninja Heroes 1体以上
 
 ![](/wp-content/uploads/2022/05/get-skill-roles-1024x1015.jpg)
 
-[get-roles](https://discord.gg/SHafTf7BAM)で該当するスタンプをクリックすることで獲得できるロールになります。
+[get-roles](https://discord.com/invite/psZpxxybcY)で該当するスタンプをクリックすることで獲得できるロールになります。
 
 ### スキルロール
 
@@ -121,4 +121,4 @@ LV２０に達すると好きな職業に転職することが可能！
 
 ![](/wp-content/uploads/2022/05/398-150x150.png)Mochaもか
 
-[#bot](https://discord.gg/MnTq5KHGr6)で『!rank』と入力することで現在のLVが確認できます。
+[#bot](https://discord.com/invite/psZpxxybcY)で『!rank』と入力することで現在のLVが確認できます。

@@ -30,7 +30,7 @@ Pixel Heroes やPixel Heroes Xをお持ちの方は誰でも参加費・事前�
 
 Pixel Heroes DAOのDiscord内特設チャンネルにて開催します。
 
-DAOへは[コチラ](https://discord.gg/4NEaFgRM)から  
+DAOへは[コチラ](https://discord.com/invite/psZpxxybcY)から  
 
 開催期間は3/11（金）12：00〜3/13（日）12：00
 
@@ -139,7 +139,7 @@ PHS＃767
 ・これを機にヒーローをお迎えした方  
 ・いつもDAOに居るメンバー
 
-[ヒーロー総選挙へ参加する](https://discord.gg/4NEaFgRM)
+[ヒーロー総選挙へ参加する](https://discord.com/invite/psZpxxybcY)
 
 参加費・事前エントリー不要で参加できますのでたくさんの応募してください。
 

@@ -26,8 +26,8 @@ Pixel Cryto Ninja Heroesの詳細は[コチラ](/lp/pcnh/)。
 ・Cryto Ninjaホルダー
 
 販売場所：  
-[Pixel Heroes DAO](https://discord.gg/xpWBVEEYfG)  
-[Ninja DAO](https://discord.gg/sUxU4sjhZD)  
+[Pixel Heroes DAO](https://discord.com/invite/psZpxxybcY)  
+[Ninja DAO](https://discord.com/invite/psZpxxybcY)  
 Discord内の特設チャンネルにてURLを公開。  
 （青色リンクからDiscordに参加できます。）
 
@@ -39,7 +39,7 @@ Discord内の特設チャンネルにてURLを公開。
 ・Cryto Ninja DAO の＠世話忍 ロール保持者
 
 販売場所：  
-[Ninja DAO](https://discord.gg/sUxU4sjhZD)  
+[Ninja DAO](https://discord.com/invite/psZpxxybcY)  
 Discord内の特設チャンネルにてURLを公開。  
 （青色リンクからDiscordに参加できます。）
 
@@ -53,7 +53,7 @@ Discord内の特設チャンネルにてURLを公開。
 （Cryto Ninja Partnersを４体以上保持者）
 
 販売場所：  
-[Ninja DAO](https://discord.gg/sUxU4sjhZD)  
+[Ninja DAO](https://discord.com/invite/psZpxxybcY)  
 Discord内の特設チャンネルにてURLを公開。  
 （青色リンクからDiscordに参加できます。）
 
@@ -120,8 +120,8 @@ PHホルダーの方はPH DAO内でHolderロールを獲得しておいてくだ
 プレセールに参加するには…
 
 1. OpenSeaで[PHS](https://opensea.io/collection/pixel-heroes-nft)か[PHX](https://opensea.io/collection/pixel-heroes-x)を購入
-2. [Pixel Heroes DAO](https://discord.gg/xpWBVEEYfG)に参加。
-3. [#Collabland-join](https://discord.gg/xzf6eZ3BDS)でウォレットを接続してHolderロールをゲット。
+2. [Pixel Heroes DAO](https://discord.com/invite/psZpxxybcY)に参加。
+3. [#Collabland-join](https://discord.com/invite/psZpxxybcY)でウォレットを接続してHolderロールをゲット。
 4. プレセールの開始を待つ！
 
 > [#ピク忍](https://twitter.com/hashtag/%E3%83%94%E3%82%AF%E5%BF%8D?src=hash&ref_src=twsrc%5Etfw) でのプレセール参加にはロールをつけとかないといけないので、お早めに準備しましょー  

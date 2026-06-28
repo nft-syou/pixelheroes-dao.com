@@ -63,7 +63,7 @@ GAMEプロジェクトで活躍する『Boo Chang』が眠いときに使う口�
 
 ![](/wp-content/uploads/2022/06/emoji01.jpg)
 
-[＃Heroスタンプ製作所](https://discord.gg/v32jct7ExF)でHEROの画像を貼って依頼することで自分のHEROをスタンプにしてもらうことができます。
+[＃Heroスタンプ製作所](https://discord.com/invite/psZpxxybcY)でHEROの画像を貼って依頼することで自分のHEROをスタンプにしてもらうことができます。
 
 上図のように使うことで自分のHEROが喋っているように使えます。
 
