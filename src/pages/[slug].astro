@@ -3,6 +3,15 @@ import { getCollection, getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { CATEGORY_NAMES } from "../data/categories.ts";
 
+// Multi-page posts: maps slug → total number of parts (including part 1)
+const NEXTPAGE_COUNTS: Record<string, number> = {
+  "1st_fanart": 4,
+  "general-election1": 2,
+  "kitasin-ehon": 4,
+  "pcnh-picturebook": 6,
+  "phx-picturebook": 6,
+};
+
 export async function getStaticPaths() {
   const posts = await getCollection("news", ({ data }) => !data.draft);
   return posts.map((p) => ({ params: { slug: p.slug } }));
@@ -29,4 +38,11 @@ const { Content } = await post.render();
       <Content />
     </div>
   </article>
+  {NEXTPAGE_COUNTS[slug] && (
+    <nav class="page-links">
+      {Array.from({ length: NEXTPAGE_COUNTS[slug] }, (_, i) => i + 1).map((n) => (
+        n === 1 ? <span>{n}</span> : <a href={`/${slug}/${n}/`}>{n}</a>
+      ))}
+    </nav>
+  )}
 </BaseLayout>
