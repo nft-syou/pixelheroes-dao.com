@@ -5,15 +5,19 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "check": "astro check"
+    "preview": "npm run build && wrangler dev",
+    "check": "astro check",
+    "deploy": "npm run build && wrangler deploy",
+    "cf-typegen": "wrangler types"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "11",
     "@astrojs/sitemap": "^3.2.0",
     "astro": "^4.16.0"
   },
   "devDependencies": {
     "node-html-markdown": "^2.0.0",
-    "node-html-parser": "^8.0.3"
+    "node-html-parser": "^8.0.3",
+    "wrangler": "^4.105.0"
   }
 }
