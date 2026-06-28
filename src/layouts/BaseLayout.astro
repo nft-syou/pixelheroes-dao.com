@@ -42,6 +42,11 @@ const bodyClass = Astro.props.bodyClass ?? (isFront
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      // SWELL のメニュー初期状態（描画前に設定してチラつきを防ぐ）
+      document.documentElement.dataset.spmenu = "closed";
+      document.documentElement.dataset.loaded = "true";
+    </script>
     <Seo title={title} description={description} canonical={canonical} ogImage={ogImage} />
     <SiteHead />
   </head>
@@ -59,5 +64,44 @@ const bodyClass = Astro.props.bodyClass ?? (isFront
       <SiteFooter />
       <SiteFixBtns />
     </div>
+    <script is:inline>
+      // SWELL の data-onclick 操作を最小実装で配線（テーマJSを除外しているため）
+      (function () {
+        var html = document.documentElement;
+        function run(action, el) {
+          if (action === "toggleMenu") {
+            html.dataset.spmenu = html.dataset.spmenu === "opened" ? "closed" : "opened";
+          } else if (action === "toggleSearch") {
+            var m = document.getElementById("search_modal");
+            if (m) {
+              var open = m.classList.toggle("is-opened"); // SWELL: .c-modal.is-opened で表示
+              m.setAttribute("aria-hidden", open ? "false" : "true");
+              if (open) { var inp = m.querySelector("input"); if (inp) inp.focus(); }
+            }
+          } else if (action === "pageTop") {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          } else if (action === "toggleAccordion") {
+            var item = el.closest(".swell-block-accordion__item");
+            if (item) {
+              var opened = item.getAttribute("aria-expanded") !== "true";
+              item.setAttribute("aria-expanded", opened ? "true" : "false");
+              var body = item.querySelector(".swell-block-accordion__body");
+              if (body) body.setAttribute("aria-hidden", opened ? "false" : "true");
+              var icon = item.querySelector(".c-switchIconBtn");
+              if (icon) icon.setAttribute("data-opened", opened ? "true" : "false");
+            }
+          }
+        }
+        document.addEventListener("click", function (e) {
+          var el = e.target.closest("[data-onclick]");
+          if (!el) return;
+          var action = el.getAttribute("data-onclick");
+          if (["toggleMenu", "toggleSearch", "pageTop", "toggleAccordion"].indexOf(action) > -1) {
+            e.preventDefault();
+            run(action, el);
+          }
+        });
+      })();
+    </script>
   </body>
 </html>
