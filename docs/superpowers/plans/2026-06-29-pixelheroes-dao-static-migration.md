@@ -354,17 +354,28 @@ git commit -m "chore: scaffold Astro project with sitemap and URL-preserving con
 
 **Files:**
 - Create: `src/components/Seo.astro`
+- Create: `src/components/SiteHead.astro`（現行 head のスタイル/フォント等を再現）
 - Create: `src/components/SiteHeader.astro`
 - Create: `src/components/SiteFooter.astro`
 - Create: `src/layouts/BaseLayout.astro`
-- Create: `src/styles/global.css`
+- Create: `src/styles/site-additions.css`（自前の最小追加スタイルのみ）
 
-- [ ] **Step 1: 現行の共通 CSS を移植**
+**スタイル方針 = 再構築せず再現する。** SWELL テーマは ~12 個の CSS に加え `<head>` 内インライン critical CSS / カスタマイザー由来 `<style>` を出力する。これを手で 1 枚に作り直すと必ずズレるため、**現行が読み込む CSS をそのまま使う**。アセット実体は Task 9 で `_archive/assets/wp-content`（themes/plugins/uploads すべて）を `public/wp-content` にコピーするので、`/wp-content/...` パスで解決できる（`?ver=` クエリは静的配信で無視され問題なし）。
 
-`_archive/assets/` 配下の主要 CSS（テーマ CSS）の中身を `src/styles/global.css` にコピーする。複数ファイルある場合は読み込み順を保って連結する。どの CSS が共通かは次で確認。
+- [ ] **Step 1: 現行 `<head>` のスタイル群を `SiteHead.astro` に再現**
 
-Run: `grep -i -o 'href="[^"]*\.css[^"]*"' _archive/pages/index.html`
-Expected: トップが読み込む CSS の一覧。これらを順に `global.css` へ集約する。
+`_archive/pages/index/index.html` の `<head>` から **スタイル・フォント・アイコン関連だけ**を抜き出して `src/components/SiteHead.astro` に貼る:
+- すべての `<link rel="stylesheet" ...>`（順序維持）
+- すべての `<style>...</style>`（インライン critical / カスタマイザー CSS）
+- `<link rel="preconnect">` / `dns-prefetch` / Web フォント `<link>`
+- `<link rel="icon">` / `apple-touch-icon` 等
+
+**含めないもの**（これらは `Seo.astro` がページ毎に出力するため重複させない）: `<title>`、`<meta name="description">`、`<link rel="canonical">`、`og:*` / `twitter:*` メタ、`<meta charset>`、`<meta name="viewport">`。
+
+抜き出す際、アセット URL の絶対オリジン `https://www.pixelheroes-dao.com` は**ルート相対**（先頭を `/wp-content/...` 等）に置換する（ローカルプレビューでも現行 CSS を参照するため）。`SiteHead.astro` はロジック不要の静的マークアップで良い。
+
+Run（候補の確認用）: `grep -ioE '<link[^>]+stylesheet[^>]*>' _archive/pages/index/index.html`
+Expected: 12 前後の stylesheet link。これらを順序維持で `SiteHead.astro` に入れる。
 
 - [ ] **Step 2: `Seo.astro`（title/description/canonical/OGP）を作成**
 
@@ -419,14 +430,17 @@ const img = ogImage ? new URL(ogImage, Astro.site).href : undefined;
 
 - [ ] **Step 4: `SiteFooter.astro` を作成**
 
-`_archive/pages/index.html` の `<footer>` をそのまま移植。フォーム（Contact）リンクは設計方針により**外す**。SNS（Twitter/YouTube）・Discord・Sitemap リンクは残す。
+`_archive/pages/index/index.html` の `<footer>` をそのまま移植（オリジンはルート相対に置換）。フォーム（Contact）リンクは設計方針により**外す**。SNS（Twitter/YouTube）・Discord・Sitemap リンクは残す。
+
+SWELL はメニュー開閉・スムーススクロール等のため `</body>` 直前に `<script src="/wp-content/themes/swell/.../*.js">` を出力する。**ナビ等の挙動再現に必要なものは SiteFooter 末尾（または BaseLayout の body 末尾）に移植**する（オリジンはルート相対化）。アナリティクス等の外部トラッキングは不要なら除外して良い。
 
 ```astro
 ---
 ---
 <footer class="site-footer">
-  <!-- 現行 <footer> を移植。Contact リンクは削除。 -->
+  <!-- 現行 <footer> markup を移植。Contact リンクは削除。 -->
 </footer>
+<!-- 現行 </body> 直前の SWELL スクリプト（メニュー開閉等）を必要分だけ移植 -->
 ```
 
 - [ ] **Step 5: `BaseLayout.astro` を作成**
@@ -434,9 +448,10 @@ const img = ogImage ? new URL(ogImage, Astro.site).href : undefined;
 ```astro
 ---
 import Seo from "../components/Seo.astro";
+import SiteHead from "../components/SiteHead.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
-import "../styles/global.css";
+import "../styles/site-additions.css";
 
 interface Props {
   title: string;
@@ -451,8 +466,8 @@ const { title, description, canonical, ogImage } = Astro.props;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="/favicon.ico" />
     <Seo title={title} description={description} canonical={canonical} ogImage={ogImage} />
+    <SiteHead />
   </head>
   <body>
     <SiteHeader />
@@ -463,6 +478,8 @@ const { title, description, canonical, ogImage } = Astro.props;
   </body>
 </html>
 ```
+
+> `<body>` の class は現行（SWELL）の body class を踏襲するとスタイルが当たりやすい。必要なら BaseLayout の `<body class="...">` に現行トップの body class を設定する。
 
 - [ ] **Step 6: トップを BaseLayout 経由に差し替えてビルド確認**
 
@@ -847,13 +864,15 @@ git commit -m "feat: add paginated category archive pages for all categories"
 - Create: `public/favicon.ico`
 - Create: `public/robots.txt`
 
-- [ ] **Step 1: アーカイブのアセットを public へコピー**
+- [ ] **Step 1: アーカイブのアセットを public へコピー（themes/plugins/uploads すべて）**
 
 Run:
 ```bash
 mkdir -p public && cp -r _archive/assets/wp-content public/wp-content
 ```
-Expected: `public/wp-content/uploads/...` に画像/PDF が配置される。HTML/MD 内の `/wp-content/uploads/...` 参照がそのまま解決可能になる。
+Expected: `public/wp-content/` 配下に **themes（SWELL の CSS/JS）・plugins（CSS/JS）・uploads（画像/PDF）すべて**が配置される。これにより `SiteHead.astro` が参照する `/wp-content/themes/swell/...css` と、本文の `/wp-content/uploads/...` 画像の双方が解決する。`?ver=` クエリ付き参照も静的配信で解決する。
+
+> 注: `public/wp-content` は Astro がそのまま `dist/` にコピーする。アセットは Git にコミットする（`_archive` は ignore だが `public/` は追跡対象）。サイズが大きい場合も、現行サイトの実体なので原則すべて含める。
 
 - [ ] **Step 2: favicon を配置**
 
