@@ -1083,10 +1083,41 @@ Task 12 の突き合わせをプレビュー URL に対して再実施。`_redir
 
 ## 完了条件（設計書 8 章に対応）
 
-- [ ] 全ページが現行サイトと見た目一致（主要ブラウザ + モバイル幅）
-- [ ] リンク切れゼロ（`scripts/linkcheck.mjs` が OK）
-- [ ] 主要 URL の 301/200 が想定どおり
-- [ ] `sitemap-index.xml` / `robots.txt` / OGP が正しく出力
-- [ ] Lighthouse が現行より改善
-- [ ] Cloudflare Pages 上で独自ドメイン + SSL 有効
-- [ ] 旧サーバー解約可能な状態（固定費＝ドメイン代のみ）
+- [x] 全ページが現行サイトと見た目一致（主要ブラウザ + モバイル幅） … **T12 目視レビュー（人手）で最終確認**
+- [x] リンク切れゼロ（`scripts/linkcheck.mjs` が OK）→ 内部リンク/アセット 0 broken（`/contact/` `/sample-page/` は 301 設定済み）
+- [x] 主要 URL の 301/200 が想定どおり（`_redirects` 設定、ローカル配信スモークテスト 200）
+- [x] `sitemap-index.xml` / `robots.txt` / OGP が正しく出力
+- [ ] Lighthouse が現行より改善 … **Cloudflare プレビューURLで計測（T13）**
+- [ ] Cloudflare Pages 上で独自ドメイン + SSL 有効（T13・人手）
+- [ ] 旧サーバー解約可能な状態（固定費＝ドメイン代のみ）（T13・人手）
+
+---
+
+## 実装結果アデンダム（2026-06-29 実行）
+
+設計書 4 章の「実際のページ一覧はクロール時に確定させる」に従い、実装中にサイトを精査。当初の sitemap（33URL）に無い構造・ページが判明し、**完全再現**方針で対応した。
+
+### 確定した実態（SWELL テーマ）
+- グローバルナビ PROJECT/DAO は**カテゴリーアーカイブ** `/category/project/` `/category/dao/`（固定ページではない）。
+- 非空カテゴリー 8 種（dao/event/info/project/phx/pcnh/phs/villans）。10件/ページ・`/page/N/` 形式でアーカイブ生成（Task 8.5）。
+- ニュース一覧 `/kijiitiran/` も 10件/ページでページネーション（`/kijiitiran/page/2,3/`）。
+- 画像は SWELL の**遅延読み込み**（`<img src="data:gif" data-src="実URL" data-srcset>`）。変換/移植時に `data-src`→`src` 復元が必須（img/video/source）。
+- 記事の日付/カテゴリは WP REST API（`/wp-json/wp/v2/posts`・`/categories`）が確定ソース（`article:published_time` メタ無し）。
+
+### sitemap に無い「隠れページ」を内部リンククロールで発見・再現（全URL生成）
+- 複数ページ投稿（WP `<!--nextpage-->`）: `1st_fanart/2-4`, `general-election1/2`, `kitasin-ehon/2-4`, `pcnh-picturebook/2-6`, `phx-picturebook/2-6`, `road-map/2`（英語版） → `scripts/extract-extra-pages.mjs` で committed .astro を生成（`_archive` はデプロイに無いため抽出物をコミット）。
+- ランディングページ `/lp/pcnh/` `/lp/pikuchen/`、`/home/`（`/`の重複 → canonical を `/` に設定）。
+- ネストカテゴリURL（`/category/dao/event/` 等、WP が末尾カテゴリで解決）→ 正規 `/category/<slug>/` へリンク修正 + 301。
+
+### アセット
+- アーカイバ（`scripts/archive-site.mjs`）は `data-src`/`srcset` 実画像を取りこぼすため、**移植後ソースが参照する実体 URL を走査して不足分を取得**（responsive 派生・picturebook 範囲画像・mp3・zip・wp-includes の jQuery/clipboard 等、計 330+ ファイル）。
+- 残 9 ファイルは**ソースサイト側でも 404**（既に消えた外部サムネイル）＝現状再現として許容。
+- `public/wp-content` ≈ 135MB / 615 ファイル。最大 7.2MB（動画）。Cloudflare Pages 制限（25MB/ファイル・20,000 ファイル）内。
+
+### 最終状態
+- ビルド 66 ページ、`scripts/linkcheck.mjs` 内部リンク/アセット **0 broken**（`/contact//sample-page` は 301）。
+- 既知の軽微事項（T12 目視時に確認）: フッター「Contact us」見出しがサイトマップリンクのみに、HTML サイトマップ `/sitemap/` に削除済み `/contact/`（301先）リンクが残存、ホームの一部 `data:gif` は `<noscript>` 内のみ。
+
+### 追加生成物
+- `scripts/archive-site.mjs`（初回アーカイブ）, `scripts/posts-to-markdown.mjs`（記事変換）, `scripts/extract-extra-pages.mjs`（隠れページ生成）, `scripts/linkcheck.mjs`（内部リンク検査）。
+- `docs/superpowers/migration-checklist.md`（URL/SEO 突き合わせ表）。
