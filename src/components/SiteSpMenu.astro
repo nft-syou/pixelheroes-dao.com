@@ -1,0 +1,24 @@
+---
+// SWELL モバイル(SP)メニュー。現行 #sp_menu を移植。
+---
+<div id="sp_menu" class="p-spMenu -right">
+	<div class="p-spMenu__inner">
+		<div class="p-spMenu__closeBtn">
+			<button class="c-iconBtn -menuBtn c-plainBtn" data-onclick="toggleMenu" aria-label="メニューを閉じる">
+				<i class="c-iconBtn__icon icon-close-thin"></i>
+			</button>
+		</div>
+		<div class="p-spMenu__body">
+			<div class="c-widget__title -spmenu">MENU</div>
+			<div class="p-spMenu__nav">
+				<ul class="c-spnav c-listMenu">
+					<li class="menu-item"><a href="/category/project/">PROJECT</a></li>
+					<li class="menu-item"><a href="/category/dao/">DAO</a></li>
+					<li class="menu-item"><a href="/road-map/">ROAD MAP</a></li>
+					<li class="menu-item"><a href="/faq/">FAQ</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="p-spMenu__overlay c-overlay" data-onclick="toggleMenu"></div>
+</div>

@@ -525,7 +525,8 @@ const raw = `
   description="Pixel Heroes が気になっている人は必見。このサイトはPixel Heroes を運営するDAO（分散型自立組織）によって運用されています。実はDAOとしての活動が始まるまでは于洋曲折がありました。このサイトにくればPixel Heroes の情報とともにDAOの運営がどんな感じで運営されているのかがわかります。"
   canonical="https://www.pixelheroes-dao.com/"
   ogImage="https://www.pixelheroes-dao.com/wp-content/uploads/2022/02/OGP2.png"
+  layout="front"
   mainClass="l-mainContent l-article"
 >
-  <div set:html={raw} />
+  <Fragment set:html={raw} />
 </BaseLayout>

@@ -1,0 +1,20 @@
+---
+// ページトップボタン + 検索モーダル（現行 .p-fixBtnWrap / #search_modal を移植）
+---
+<div class="p-fixBtnWrap">
+	<button id="pagetop" class="c-fixBtn c-plainBtn hov-bg-main" data-onclick="pageTop" aria-label="ページトップボタン" data-has-text="">
+		<i class="c-fixBtn__icon icon-chevron-up" role="presentation"></i>
+	</button>
+</div>
+<div id="search_modal" class="c-modal p-searchModal">
+	<div class="c-overlay" data-onclick="toggleSearch"></div>
+	<div class="p-searchModal__inner">
+		<form role="search" method="get" class="c-searchForm" action="/">
+			<input type="text" value="" name="s" class="c-searchForm__s s" placeholder="検索" aria-label="検索ワード">
+			<button type="submit" class="c-searchForm__submit icon-search hov-opacity u-bg-main" value="search" aria-label="検索を実行する"></button>
+		</form>
+		<button class="c-modal__close c-plainBtn" data-onclick="toggleSearch">
+			<i class="icon-batsu"></i> 閉じる
+		</button>
+	</div>
+</div>
